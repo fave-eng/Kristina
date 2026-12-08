@@ -1,0 +1,824 @@
+{
+  "id": "lesson-32",
+  "number": 32,
+  "title": "Revision 2 · Work, Food & Experiences",
+  "subtitle": "Fresh practice · Conditionals · Present Perfect · Practical English · Work, TV, country & restaurant vocabulary",
+  "status": "available",
+  "publishedAt": "2026-12-08",
+  "notification": {
+    "enabled": true,
+    "version": 1
+  },
+  "grammarIds": [
+    "grammar-first-second-conditionals",
+    "grammar-present-perfect-simple",
+    "grammar-present-perfect-continuous",
+    "grammar-future-forms"
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "title": "01 · A new opportunity",
+      "eyebrow": "Revision · Original practice",
+      "text": "Read a new story and think about which grammar form fits the context."
+    },
+    {
+      "type": "exercise",
+      "id": "rev32-story",
+      "title": "A · Read the story and choose the correct form.",
+      "instructions": "Read the whole text and choose the best option in each gap.",
+      "layout": "continuous-gaps",
+      "introTitle": "A different kind of weekend",
+      "hideAnswersOnError": true,
+      "paragraphs": [
+        [
+          "Mia ",
+          {
+            "type": "gap",
+            "id": "1",
+            "input": "select",
+            "options": [
+              "worked last year",
+              "has worked",
+              "is work"
+            ],
+            "answer": "has worked",
+            "width": "medium"
+          },
+          " at a small café for three years. Recently, she ",
+          {
+            "type": "gap",
+            "id": "2",
+            "input": "select",
+            "options": [
+              "has been thinking",
+              "thought yesterday",
+              "thinks since"
+            ],
+            "answer": "has been thinking",
+            "width": "wide"
+          },
+          " about changing jobs. She ",
+          {
+            "type": "gap",
+            "id": "3",
+            "input": "select",
+            "options": [
+              "has applied yesterday",
+              "applied",
+              "has been applying yesterday"
+            ],
+            "answer": "applied",
+            "width": "medium"
+          },
+          " for an internship last Tuesday and ",
+          {
+            "type": "gap",
+            "id": "4",
+            "input": "select",
+            "options": [
+              "has already had",
+              "already had last Tuesday",
+              "is having since"
+            ],
+            "answer": "has already had",
+            "width": "wide"
+          },
+          " her first interview. She is nervous because she ",
+          {
+            "type": "gap",
+            "id": "5",
+            "input": "select",
+            "options": [
+              "has never worked",
+              "never worked yesterday",
+              "is never working"
+            ],
+            "answer": "has never worked",
+            "width": "wide"
+          },
+          " in an office before."
+        ],
+        [
+          "Her friend said, 'If you ",
+          {
+            "type": "gap",
+            "id": "6",
+            "input": "select",
+            "options": [
+              "will get",
+              "get",
+              "would get"
+            ],
+            "answer": "get",
+            "width": "medium"
+          },
+          " the job, you'll learn a lot.' Mia replied, 'If I ",
+          {
+            "type": "gap",
+            "id": "7",
+            "input": "select",
+            "options": [
+              "have",
+              "had",
+              "will have"
+            ],
+            "answer": "had",
+            "width": "medium"
+          },
+          " more free time, I'd travel more.' While she waits for a reply, she is taking an online course. She ",
+          {
+            "type": "gap",
+            "id": "8",
+            "input": "select",
+            "options": [
+              "has been studying",
+              "studied yesterday",
+              "is studied"
+            ],
+            "answer": "has been studying",
+            "width": "wide"
+          },
+          " every evening for the past two weeks."
+        ]
+      ]
+    },
+    {
+      "type": "section",
+      "title": "02 · Perfect tenses",
+      "eyebrow": "Revision · Original practice",
+      "text": "Choose carefully between past and present connections, results and duration."
+    },
+    {
+      "type": "exercise",
+      "id": "rev32-perfect",
+      "title": "B · Present Perfect Simple, Continuous or Past Simple?",
+      "instructions": "Choose the correct form in the context provided.",
+      "hideAnswersOnError": true,
+      "inlineNumberedItems": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "single",
+          "segments": [
+            "I ",
+            " that documentary last night."
+          ],
+          "options": [
+            "have seen",
+            "saw"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "single",
+          "segments": [
+            "We ",
+            " each other since primary school."
+          ],
+          "options": [
+            "have known",
+            "have been knowing"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "single",
+          "segments": [
+            "How long ",
+            " here? You look exhausted."
+          ],
+          "options": [
+            "have you been waiting",
+            "did you wait yesterday"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "single",
+          "segments": [
+            "She ",
+            " the covering letter."
+          ],
+          "options": [
+            "has already sent",
+            "sent tomorrow"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "single",
+          "segments": [
+            "They ",
+            " the kitchen all morning. Their clothes are covered in paint."
+          ],
+          "options": [
+            "have been painting",
+            "have painted yesterday"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "single",
+          "segments": [
+            "I ",
+            " the report yet."
+          ],
+          "options": [
+            "haven’t finished",
+            "didn’t finish last year"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "7",
+          "number": 7,
+          "input": "single",
+          "segments": [
+            "He ",
+            " his new laptop last Monday."
+          ],
+          "options": [
+            "bought",
+            "has bought last Monday"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "rev32-time",
+      "title": "C · For, since, already, yet or just?",
+      "instructions": "Choose the time expression that makes the sentence natural.",
+      "hideAnswersOnError": true,
+      "inlineNumberedItems": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "select",
+          "segments": [
+            "I’ve lived here ",
+            " five years."
+          ],
+          "options": [
+            "since",
+            "for"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "select",
+          "segments": [
+            "We’ve known one another ",
+            " 2021."
+          ],
+          "options": [
+            "since",
+            "for"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "select",
+          "segments": [
+            "Have you finished your application ",
+            "?"
+          ],
+          "options": [
+            "yet",
+            "already"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "select",
+          "segments": [
+            "I’ve ",
+            " spoken to the manager. (A moment ago.)"
+          ],
+          "options": [
+            "just",
+            "yet"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "select",
+          "segments": [
+            "She has ",
+            " read the article, so she doesn’t need it again."
+          ],
+          "options": [
+            "already",
+            "since"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "03 · What would happen?",
+      "eyebrow": "Revision · Original practice",
+      "text": "Decide whether the situation is a real possibility or an imaginary one."
+    },
+    {
+      "type": "exercise",
+      "id": "rev32-conditionals",
+      "title": "D · First or second conditional?",
+      "instructions": "Use the situation and the verb in the other clause to choose the conditional.",
+      "hideAnswersOnError": true,
+      "inlineNumberedItems": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "single",
+          "segments": [
+            "If I ",
+            " the scholarship, I’ll study abroad."
+          ],
+          "options": [
+            "get",
+            "got"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "single",
+          "segments": [
+            "If I ",
+            " you, I’d ask for more information. (Formal standard hypothetical.)"
+          ],
+          "options": [
+            "was",
+            "were"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "single",
+          "segments": [
+            "If the café is full, we ",
+            " somewhere else."
+          ],
+          "options": [
+            "will go",
+            "would go"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "single",
+          "segments": [
+            "If she ",
+            " more work experience, she could apply for that position."
+          ],
+          "options": [
+            "had",
+            "has"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "single",
+          "segments": [
+            "I’ll call you if I ",
+            " anything about the interview."
+          ],
+          "options": [
+            "hear",
+            "will hear"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "single",
+          "segments": [
+            "If he lived closer, he ",
+            " to our club every week."
+          ],
+          "options": [
+            "could come",
+            "can come"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "rev32-word-order",
+      "title": "E · Build natural questions",
+      "instructions": "Drag the words into the correct order. On a phone, tap two words to swap them.",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "word-order",
+          "prompt": "have / you / ever / applied / for / a / scholarship",
+          "acceptedAnswers": [
+            "Have you ever applied for a scholarship?"
+          ]
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "word-order",
+          "prompt": "how / long / have / you / been / studying / English",
+          "acceptedAnswers": [
+            "How long have you been studying English?"
+          ]
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "word-order",
+          "prompt": "what / would / you / do / if / you / lost / your / phone",
+          "acceptedAnswers": [
+            "What would you do if you lost your phone?"
+          ]
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "word-order",
+          "prompt": "did / you / enjoy / the / documentary / last / night",
+          "acceptedAnswers": [
+            "Did you enjoy the documentary last night?"
+          ]
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "word-order",
+          "prompt": "can / you / tell / me / where / the / station / is",
+          "acceptedAnswers": [
+            "Can you tell me where the station is?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "04 · Everyday English",
+      "eyebrow": "Revision · Original practice",
+      "text": "Recycle vocabulary from the lessons through new, practical situations."
+    },
+    {
+      "type": "exercise",
+      "id": "rev32-vocab",
+      "title": "F · Work, TV, the countryside and restaurants",
+      "instructions": "Choose the word or expression which completes each new sentence.",
+      "hideAnswersOnError": true,
+      "inlineNumberedItems": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "select",
+          "segments": [
+            "The university gave her a ",
+            " to help pay for her studies."
+          ],
+          "options": [
+            "scholarship",
+            "corkscrew",
+            "weather forecast"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "select",
+          "segments": [
+            "Please attach your CV and a ",
+            "."
+          ],
+          "options": [
+            "covering letter",
+            "tablecloth",
+            "documentary"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "select",
+          "segments": [
+            "I don’t want to watch the programme live. I’ll use the ",
+            " service tomorrow."
+          ],
+          "options": [
+            "catch-up",
+            "foreground",
+            "grant"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "select",
+          "segments": [
+            "The TV is too loud. Can you ",
+            " the volume?"
+          ],
+          "options": [
+            "turn down",
+            "turn over",
+            "turn on"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "select",
+          "segments": [
+            "A narrow river running through the valley is a ",
+            "."
+          ],
+          "options": [
+            "stream",
+            "cliff",
+            "gate"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "select",
+          "segments": [
+            "We need to ",
+            " these glass bottles instead of throwing them away."
+          ],
+          "options": [
+            "recycle",
+            "replay",
+            "reheat"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "7",
+          "number": 7,
+          "input": "select",
+          "segments": [
+            "Could you bring us another ",
+            "? I’ve spilt some sauce."
+          ],
+          "options": [
+            "napkin",
+            "intern",
+            "scholarship"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "8",
+          "number": 8,
+          "input": "select",
+          "segments": [
+            "The waiter brought the drinks to our table on a ",
+            "."
+          ],
+          "options": [
+            "tray",
+            "bush",
+            "lecture"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "9",
+          "number": 9,
+          "input": "select",
+          "segments": [
+            "Could we have a ",
+            " of water for the table?"
+          ],
+          "options": [
+            "jug",
+            "bin",
+            "bowl"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "10",
+          "number": 10,
+          "input": "select",
+          "segments": [
+            "She watched six episodes of the series yesterday. She ",
+            " it."
+          ],
+          "options": [
+            "binge-watched",
+            "turned down",
+            "recycled"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "rev32-dialogue",
+      "title": "G · Complete the conversation at a café",
+      "instructions": "Complete the conversation. Write the missing word or phrase.",
+      "layout": "dialogue",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "2",
+          "number": 2,
+          "input": "gaps",
+          "segments": [
+            "Yes, of ",
+            "."
+          ],
+          "answers": [
+            "course"
+          ]
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "gaps",
+          "segments": [
+            "Could we have the ",
+            ", please?"
+          ],
+          "answers": [
+            "menu"
+          ]
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "gaps",
+          "segments": [
+            "Certainly. Would you like something to ",
+            "?"
+          ],
+          "answers": [
+            "drink"
+          ]
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "gaps",
+          "segments": [
+            "Just some tap water, ",
+            "."
+          ],
+          "answers": [
+            "please"
+          ]
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "gaps",
+          "segments": [
+            "Are you ready to ",
+            "?"
+          ],
+          "answers": [
+            "order"
+          ]
+        },
+        {
+          "id": "7",
+          "number": 7,
+          "input": "gaps",
+          "segments": [
+            "Yes. I’ll have the soup as a ",
+            "."
+          ],
+          "answers": [
+            "starter"
+          ]
+        }
+      ],
+      "dialogueLines": [
+        {
+          "speaker": "Customer",
+          "text": "Good evening. Have you got a table for two?"
+        },
+        {
+          "speaker": "Waiter",
+          "itemIds": [
+            "2"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "itemIds": [
+            "3"
+          ]
+        },
+        {
+          "speaker": "Waiter",
+          "itemIds": [
+            "4"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "itemIds": [
+            "5"
+          ]
+        },
+        {
+          "speaker": "Waiter",
+          "itemIds": [
+            "6"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "itemIds": [
+            "7"
+          ]
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Of course. Anything else?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "No, thank you."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "05 · Personal application",
+      "eyebrow": "Revision · Original practice",
+      "text": "Use the revised structures in your own words."
+    },
+    {
+      "type": "exercise",
+      "id": "rev32-open",
+      "title": "H · Your turn",
+      "instructions": "Write your own answers. These are saved for your teacher and are not automatically scored.",
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "textarea",
+          "prompt": "Write about something you have achieved and something you have been working on recently. Explain the difference in meaning.",
+          "placeholder": "Write 2–4 sentences…",
+          "scored": false
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "textarea",
+          "prompt": "Imagine you are offered a new job in another city. What will you do if you accept it? What would you do if money were not a problem?",
+          "placeholder": "Write 2–4 sentences…",
+          "scored": false
+        }
+      ]
+    }
+  ],
+  "totalPoints": 47
+}

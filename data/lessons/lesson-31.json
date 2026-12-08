@@ -1,0 +1,730 @@
+{
+  "id": "lesson-31",
+  "number": 31,
+  "title": "Revision 1 · A Weekend Away",
+  "subtitle": "Fresh practice · Present & past tenses · Articles · Possessives · Travel, shops & plans",
+  "status": "available",
+  "publishedAt": "2026-12-08",
+  "notification": {
+    "enabled": true,
+    "version": 1
+  },
+  "grammarIds": [
+    "grammar-pronouns",
+    "grammar-present-tenses",
+    "grammar-possessives",
+    "grammar-past-simple-continuous-used-to",
+    "grammar-prepositions-place",
+    "grammar-articles",
+    "grammar-future-forms"
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "title": "01 · A weekend away",
+      "eyebrow": "Revision · Original practice",
+      "text": "Read a new story and choose forms that make sense in context."
+    },
+    {
+      "type": "exercise",
+      "id": "rev31-story",
+      "title": "A · Read the message. Choose the correct words.",
+      "instructions": "Read the whole text and choose the best option in each gap.",
+      "layout": "continuous-gaps",
+      "introTitle": "A message from Alex",
+      "hideAnswersOnError": true,
+      "paragraphs": [
+        [
+          "Hi! I usually ",
+          {
+            "type": "gap",
+            "id": "1",
+            "input": "select",
+            "options": [
+              "work",
+              "am working",
+              "worked"
+            ],
+            "answer": "work",
+            "width": "medium"
+          },
+          " on Saturdays, but this weekend I ",
+          {
+            "type": "gap",
+            "id": "2",
+            "input": "select",
+            "options": [
+              "visit",
+              "am visiting",
+              "visited"
+            ],
+            "answer": "am visiting",
+            "width": "medium"
+          },
+          " my sister in Brighton. We ",
+          {
+            "type": "gap",
+            "id": "3",
+            "input": "select",
+            "options": [
+              "used to",
+              "are used to",
+              "use to"
+            ],
+            "answer": "used to",
+            "width": "medium"
+          },
+          " spend every summer there when we were children. Yesterday, while I ",
+          {
+            "type": "gap",
+            "id": "4",
+            "input": "select",
+            "options": [
+              "packed",
+              "was packing",
+              "pack"
+            ],
+            "answer": "was packing",
+            "width": "medium"
+          },
+          ", I realised that I couldn't find my raincoat."
+        ],
+        [
+          "I looked ",
+          {
+            "type": "gap",
+            "id": "5",
+            "input": "select",
+            "options": [
+              "under",
+              "between",
+              "opposite"
+            ],
+            "answer": "under",
+            "width": "medium"
+          },
+          " the bed and then found it behind the wardrobe. My sister has already bought our train tickets, so we ",
+          {
+            "type": "gap",
+            "id": "6",
+            "input": "select",
+            "options": [
+              "are leaving",
+              "leave yesterday",
+              "left"
+            ],
+            "answer": "are leaving",
+            "width": "medium"
+          },
+          " at nine tomorrow morning. The forecast says it ",
+          {
+            "type": "gap",
+            "id": "7",
+            "input": "select",
+            "options": [
+              "was raining",
+              "will rain",
+              "rained"
+            ],
+            "answer": "will rain",
+            "width": "medium"
+          },
+          " on Sunday, so I'm taking an umbrella too. See you soon!"
+        ]
+      ]
+    },
+    {
+      "type": "section",
+      "title": "02 · Questions & everyday grammar",
+      "eyebrow": "Revision · Original practice",
+      "text": "Select the forms, then build questions by moving the word tiles."
+    },
+    {
+      "type": "exercise",
+      "id": "rev31-present",
+      "title": "B · Present simple or present continuous?",
+      "instructions": "Choose the correct form for each situation.",
+      "hideAnswersOnError": true,
+      "inlineNumberedItems": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "single",
+          "segments": [
+            "My cousin usually ",
+            " the bus to college."
+          ],
+          "options": [
+            "takes",
+            "is taking"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "single",
+          "segments": [
+            "Please be quiet. I ",
+            " to book our tickets."
+          ],
+          "options": [
+            "try",
+            "am trying"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "single",
+          "segments": [
+            "This jacket ",
+            " to my brother."
+          ],
+          "options": [
+            "belongs",
+            "is belonging"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "single",
+          "segments": [
+            "We ",
+            " dinner with our friends tonight. We arranged it yesterday."
+          ],
+          "options": [
+            "have",
+            "are having"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "single",
+          "segments": [
+            "Where ",
+            " right now?"
+          ],
+          "options": [
+            "do you go",
+            "are you going"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "single",
+          "segments": [
+            "My parents ",
+            " the news very often."
+          ],
+          "options": [
+            "don’t watch",
+            "aren’t watching"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "rev31-past",
+      "title": "C · Past simple, past continuous or used to?",
+      "instructions": "Think about finished events, actions in progress and past habits.",
+      "hideAnswersOnError": true,
+      "inlineNumberedItems": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "single",
+          "segments": [
+            "I ",
+            " when the lights went out."
+          ],
+          "options": [
+            "was reading",
+            "read"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "single",
+          "segments": [
+            "We ",
+            " near the sea when I was little, but now we live in a city."
+          ],
+          "options": [
+            "used to live",
+            "were living"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "single",
+          "segments": [
+            "While they ",
+            " home, it started to snow."
+          ],
+          "options": [
+            "walked",
+            "were walking"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "single",
+          "segments": [
+            "I ",
+            " my phone yesterday, but someone found it."
+          ],
+          "options": [
+            "lost",
+            "was losing"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "single",
+          "segments": [
+            "Did you ",
+            " go camping with your family?"
+          ],
+          "options": [
+            "used to",
+            "use to"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "single",
+          "segments": [
+            "At ten o’clock last night, Anna ",
+            " for her exam."
+          ],
+          "options": [
+            "studied",
+            "was studying"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "rev31-questions",
+      "title": "D · Put the words in order to make questions",
+      "instructions": "Drag the words into the correct order. On a phone, tap two words to swap them.",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "word-order",
+          "prompt": "usually / where / do / your / friends / meet",
+          "acceptedAnswers": [
+            "Where do your friends usually meet?"
+          ]
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "word-order",
+          "prompt": "were / you / what / doing / yesterday / evening",
+          "acceptedAnswers": [
+            "What were you doing yesterday evening?"
+          ]
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "word-order",
+          "prompt": "your / did / use / family / to / travel / abroad",
+          "acceptedAnswers": [
+            "Did your family use to travel abroad?"
+          ]
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "word-order",
+          "prompt": "are / who / you / going / with",
+          "acceptedAnswers": [
+            "Who are you going with?"
+          ]
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "word-order",
+          "prompt": "this / whose / is / suitcase",
+          "acceptedAnswers": [
+            "Whose suitcase is this?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "03 · Objects, people and places",
+      "eyebrow": "Revision · Original practice",
+      "text": "Apply articles, possessives and vocabulary in new everyday contexts."
+    },
+    {
+      "type": "exercise",
+      "id": "rev31-possessives",
+      "title": "E · Articles and possessives",
+      "instructions": "Choose the only correct form in each context.",
+      "hideAnswersOnError": true,
+      "inlineNumberedItems": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "select",
+          "segments": [
+            "This isn’t my scarf. It’s ",
+            "."
+          ],
+          "options": [
+            "hers",
+            "her"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "select",
+          "segments": [
+            "My friends invited us to ",
+            " barbecue on Saturday. (First mention.)"
+          ],
+          "options": [
+            "a",
+            "the",
+            "—"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "select",
+          "segments": [
+            "We visited ",
+            " same museum again yesterday."
+          ],
+          "options": [
+            "a",
+            "the",
+            "—"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "select",
+          "segments": [
+            "Is this ",
+            " camera? (One person called Tom.)"
+          ],
+          "options": [
+            "Tom’s",
+            "Toms",
+            "Toms’"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "select",
+          "segments": [
+            "Our neighbours have a dog. ",
+            " name is Milo."
+          ],
+          "options": [
+            "Its",
+            "It’s"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "select",
+          "segments": [
+            "I usually have ",
+            " breakfast at home."
+          ],
+          "options": [
+            "a",
+            "the",
+            "—"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "rev31-vocab",
+      "title": "F · Travel, shopping and photography",
+      "instructions": "Choose the expression that fits each new situation.",
+      "hideAnswersOnError": true,
+      "inlineNumberedItems": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "select",
+          "segments": [
+            "The shop doesn’t have that size. It’s ",
+            "."
+          ],
+          "options": [
+            "in stock",
+            "sold out",
+            "trying on"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "select",
+          "segments": [
+            "Before your flight, check that you have your ",
+            "."
+          ],
+          "options": [
+            "documents",
+            "foreground",
+            "flash"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "select",
+          "segments": [
+            "You can buy fresh vegetables at the ",
+            "."
+          ],
+          "options": [
+            "jeweller’s",
+            "greengrocer’s",
+            "stationer’s"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "select",
+          "segments": [
+            "Could I ",
+            " these trainers before I buy them?"
+          ],
+          "options": [
+            "try on",
+            "throw away",
+            "look after"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "select",
+          "segments": [
+            "The person nearest the camera is in the ",
+            "."
+          ],
+          "options": [
+            "distance",
+            "background",
+            "foreground"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "select",
+          "segments": [
+            "Please ",
+            " your clothes before we leave."
+          ],
+          "options": [
+            "put away",
+            "close down",
+            "sell out"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "7",
+          "number": 7,
+          "input": "select",
+          "segments": [
+            "The subject is blurry. The photo is ",
+            "."
+          ],
+          "options": [
+            "out of focus",
+            "in stock",
+            "on the right"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "8",
+          "number": 8,
+          "input": "select",
+          "segments": [
+            "I need to take an ",
+            " so I can charge my phone abroad."
+          ],
+          "options": [
+            "adaptor",
+            "intern",
+            "advert"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "rev31-future",
+      "title": "G · Future plans, predictions and offers",
+      "instructions": "Distinguish plans, evidence-based predictions, opinions and offers.",
+      "hideAnswersOnError": true,
+      "inlineNumberedItems": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "single",
+          "segments": [
+            "Look at those dark clouds! It ",
+            "."
+          ],
+          "options": [
+            "is going to rain",
+            "rains yesterday"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "single",
+          "segments": [
+            "I think our team ",
+            " the match."
+          ],
+          "options": [
+            "will win",
+            "is winning yesterday"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "single",
+          "segments": [
+            "We have already booked a table. We ",
+            " them at seven tonight."
+          ],
+          "options": [
+            "are meeting",
+            "met"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "single",
+          "segments": [
+            "This bag looks heavy. ",
+            " it for you?"
+          ],
+          "options": [
+            "Shall I carry",
+            "Did I carry"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "single",
+          "segments": [
+            "Be careful! You ",
+            " those plates."
+          ],
+          "options": [
+            "are going to drop",
+            "dropped"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "04 · Use it yourself",
+      "eyebrow": "Revision · Original practice",
+      "text": "Write about situations in your own life. These answers are for teacher feedback."
+    },
+    {
+      "type": "exercise",
+      "id": "rev31-open",
+      "title": "H · Your turn",
+      "instructions": "Write your own answers. These are saved for your teacher and are not automatically scored.",
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "textarea",
+          "prompt": "Describe a small problem you had during a trip or a day out. What were you doing when it happened? What did you do next?",
+          "placeholder": "Write 2–4 sentences…",
+          "scored": false
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "textarea",
+          "prompt": "Imagine you are going away next weekend. Write about your arrangements, your plans and one prediction.",
+          "placeholder": "Write 2–4 sentences…",
+          "scored": false
+        }
+      ]
+    }
+  ],
+  "totalPoints": 43
+}
