@@ -103,13 +103,18 @@
     (() => {
       'use strict';
 
-      /*
-       * The same pronunciation method as in the reference vocabulary file:
-       * system Web Speech API, British English (en-GB),
-       * standard device speed, pitch and volume.
-       */
+      /* Pronunciation must use the selected Apple Daniel voice, never a default substitute. */
       const speech = window.speechSynthesis;
+      const REQUIRED_VOICE_URI = 'com.apple.voice.compact.en-GB.Daniel';
       let activeButton = null;
+
+      function getDanielVoice() {
+        if (!speech || typeof speech.getVoices !== 'function') return null;
+        return speech.getVoices().find((voice) => voice.voiceURI === REQUIRED_VOICE_URI) || null;
+      }
+
+      // Ask the browser to load the available voices as soon as this page opens.
+      if (speech && typeof speech.getVoices === 'function') speech.getVoices();
 
       function stopAudio() {
         if (speech) speech.cancel();
@@ -122,9 +127,9 @@
       function showAudioError() {
         const toast = document.getElementById('app-toast');
         if (!toast) return;
-        toast.textContent = 'Pronunciation is unavailable on this device.';
+        toast.textContent = 'Daniel (en-GB) is not available in this browser. Enable this Apple system voice to hear the selected pronunciation.';
         toast.classList.add('show');
-        window.setTimeout(() => toast.classList.remove('show'), 2800);
+        window.setTimeout(() => toast.classList.remove('show'), 6500);
       }
 
       function prepareSpeechText(text) {
@@ -140,11 +145,19 @@
           return;
         }
 
+        const danielVoice = getDanielVoice();
+        if (!danielVoice) {
+          stopAudio();
+          showAudioError();
+          return;
+        }
+
         stopAudio();
         activeButton = button;
         button?.classList.add('is-speaking');
 
         const utterance = new SpeechSynthesisUtterance(cleanText);
+        utterance.voice = danielVoice;
         utterance.lang = 'en-GB';
         utterance.rate = 1;
         utterance.pitch = 1;
