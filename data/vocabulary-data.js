@@ -4569,5 +4569,152 @@ window.VOCABULARY_DATA = [
         "exampleRu": "Мне нужна нитка, чтобы пришить пуговицу."
       }
     ]
+  },
+  {
+    "id": "vocab-lesson-36-diy-actions",
+    "title": "DIY actions and useful verbs",
+    "label": "Lesson 36 · DIY actions",
+    "icon": "🛠️",
+    "type": "lesson",
+    "linkedLessonId": "lesson-36",
+    "page": "vocabulary.html?id=vocab-lesson-36-diy-actions",
+    "words": [
+      {
+        "id": "lesson-36-put-up",
+        "en": "put up",
+        "ru": "устанавливать; вешать (полки)",
+        "transcription": "/pʊt ʌp/",
+        "exampleEn": "They are putting up some shelves.",
+        "exampleRu": "Они устанавливают полки."
+      },
+      {
+        "id": "lesson-36-tie",
+        "en": "tie",
+        "ru": "завязывать",
+        "transcription": "/taɪ/",
+        "exampleEn": "She is tying her shoelace.",
+        "exampleRu": "Она завязывает шнурок."
+      },
+      {
+        "id": "lesson-36-mend",
+        "en": "mend",
+        "ru": "чинить; зашивать",
+        "transcription": "/mend/",
+        "exampleEn": "He is mending a broken vase.",
+        "exampleRu": "Он чинит разбитую вазу."
+      },
+      {
+        "id": "lesson-36-stick",
+        "en": "stick",
+        "ru": "приклеивать; прикреплять",
+        "transcription": "/stɪk/",
+        "exampleEn": "Stick the label on the box.",
+        "exampleRu": "Приклей этикетку на коробку."
+      },
+      {
+        "id": "lesson-36-set-up",
+        "en": "set up",
+        "ru": "устанавливать, настраивать оборудование",
+        "transcription": "/set ʌp/",
+        "exampleEn": "He is setting up a home cinema system.",
+        "exampleRu": "Он устанавливает домашний кинотеатр."
+      },
+      {
+        "id": "lesson-36-put-together",
+        "en": "put together",
+        "ru": "собирать из частей",
+        "transcription": "/pʊt təˈɡeðə/",
+        "exampleEn": "They are putting together a cupboard.",
+        "exampleRu": "Они собирают шкаф."
+      },
+      {
+        "id": "lesson-36-absorb",
+        "en": "absorb",
+        "ru": "впитывать",
+        "transcription": "/əbˈzɔːb/",
+        "exampleEn": "Dry skin absorbs the cream.",
+        "exampleRu": "Сухая кожа впитывает крем."
+      },
+      {
+        "id": "lesson-36-apply",
+        "en": "apply",
+        "ru": "наносить (крем, средство)",
+        "transcription": "/əˈplaɪ/",
+        "exampleEn": "Apply a layer of sunscreen.",
+        "exampleRu": "Нанеси слой солнцезащитного крема."
+      },
+      {
+        "id": "lesson-36-restore",
+        "en": "restore",
+        "ru": "реставрировать; восстанавливать",
+        "transcription": "/rɪˈstɔː/",
+        "exampleEn": "They are restoring the old painting.",
+        "exampleRu": "Они реставрируют старую картину."
+      },
+      {
+        "id": "lesson-36-stuff",
+        "en": "stuff",
+        "ru": "набивать; наполнять",
+        "transcription": "/stʌf/",
+        "exampleEn": "Stuff your boots with newspaper.",
+        "exampleRu": "Набей ботинки газетами."
+      },
+      {
+        "id": "lesson-36-rub",
+        "en": "rub",
+        "ru": "тереть; растирать",
+        "transcription": "/rʌb/",
+        "exampleEn": "Can you rub my back?",
+        "exampleRu": "Можешь растереть мне спину?"
+      },
+      {
+        "id": "lesson-36-seal",
+        "en": "seal",
+        "ru": "запечатывать; герметично закрывать",
+        "transcription": "/siːl/",
+        "exampleEn": "Seal the envelope before posting it.",
+        "exampleRu": "Запечатай конверт перед отправкой."
+      },
+      {
+        "id": "lesson-36-rinse",
+        "en": "rinse",
+        "ru": "ополаскивать; смывать водой",
+        "transcription": "/rɪns/",
+        "exampleEn": "Rinse your hair after shampooing.",
+        "exampleRu": "Ополосни волосы после шампуня."
+      },
+      {
+        "id": "lesson-36-crumple",
+        "en": "crumple",
+        "ru": "комкать; сминать",
+        "transcription": "/ˈkrʌmpəl/",
+        "exampleEn": "Crumple some newspaper into a ball.",
+        "exampleRu": "Скомкай немного газеты в шарик."
+      },
+      {
+        "id": "lesson-36-keep-away-from",
+        "en": "keep away from",
+        "ru": "держаться подальше от",
+        "transcription": "/ˌkiːp əˈweɪ frɒm/",
+        "exampleEn": "Keep away from the edge of the cliff.",
+        "exampleRu": "Держись подальше от края обрыва."
+      },
+      {
+        "id": "lesson-36-place",
+        "en": "place",
+        "ru": "класть; размещать (аккуратно)",
+        "transcription": "/pleɪs/",
+        "exampleEn": "Place the decorations on top of the cake.",
+        "exampleRu": "Аккуратно положи украшения на торт."
+      },
+      {
+        "id": "lesson-36-shoelace",
+        "en": "shoelace",
+        "ru": "шнурок",
+        "transcription": "/ˈʃuːleɪs/",
+        "exampleEn": "My shoelace is untied.",
+        "exampleRu": "У меня развязался шнурок."
+      }
+    ]
   }
 ];

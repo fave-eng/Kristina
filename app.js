@@ -2438,6 +2438,15 @@
 
   // Compact workbook-style a/b/c choices. The printed example is static,
   // but every other row uses the standard scored radio input and progress logic.
+  // Homework 36: each original photo remains beside its sentence and answer.
+  function renderPhotoSentenceGrid(block, blockId) {
+    const items = Array.isArray(block.items) ? block.items : [];
+    return `<div class="photo-sentence-grid">${items.map((item, index) => `<div class="photo-sentence-card">
+      <img class="photo-sentence-img" src="${escapeHtml(item.image || '')}" alt="${escapeHtml(item.imageAlt || '')}" loading="lazy">
+      ${renderExerciseItem(item, blockId, index)}
+    </div>`).join('')}</div>`;
+  }
+
   function renderAbcChoicesExercise(block, blockId) {
     const items = Array.isArray(block.items) ? block.items : [];
     return `<div class="abc-exercise">${items.map((item, index) => {
@@ -2650,7 +2659,9 @@
           }).join('')}</div>`
         : '';
       const intro = block.introTitle || block.introText ? `<div class="exercise-source"><h4>${escapeHtml(block.introTitle || '')}</h4>${block.introText ? `<p>${escapeHtml(block.introText)}</p>` : ''}</div>` : '';
-      const exerciseContent = block.layout === 'dependent-dialogue'
+      const exerciseContent = block.layout === 'photo-sentence-grid'
+        ? renderPhotoSentenceGrid(block, id)
+        : block.layout === 'dependent-dialogue' 
         ? renderDependentDialogueExercise(block, id)
         : block.layout === 'dialogue'
         ? renderDialogueExercise(block, id)
