@@ -4251,5 +4251,96 @@ window.VOCABULARY_DATA = [
         "exampleRu": "Здесь курение запрещено."
       }
     ]
+  },
+  {
+    "id": "vocab-lesson-34-ability-and-diy",
+    "title": "Ability & everyday situations",
+    "label": "Lesson 34 · Do it yourself",
+    "icon": "🛠️",
+    "type": "lesson",
+    "linkedLessonId": "lesson-34",
+    "page": "vocabulary.html?id=vocab-lesson-34-ability-and-diy",
+    "words": [
+      {
+        "id": "lesson-34-sew",
+        "en": "sew",
+        "ru": "шить",
+        "transcription": "/səʊ/",
+        "exampleEn": "My grandmother taught me to sew.",
+        "exampleRu": "Бабушка научила меня шить."
+      },
+      {
+        "id": "lesson-34-personal-problems",
+        "en": "personal problems",
+        "ru": "личные проблемы",
+        "transcription": "/ˈpɜːsənəl ˈprɒbləmz/",
+        "exampleEn": "It’s difficult to forget personal problems at work.",
+        "exampleRu": "На работе трудно забыть о личных проблемах."
+      },
+      {
+        "id": "lesson-34-software",
+        "en": "software",
+        "ru": "программное обеспечение",
+        "transcription": "/ˈsɒftweə/",
+        "exampleEn": "Our team uses new software.",
+        "exampleRu": "Наша команда использует новое программное обеспечение."
+      },
+      {
+        "id": "lesson-34-get-a-refund",
+        "en": "get a refund",
+        "ru": "получить возврат денег",
+        "transcription": "/ɡet ə ˈriːfʌnd/",
+        "exampleEn": "I asked to get a refund for the top.",
+        "exampleRu": "Я попросила вернуть деньги за топ."
+      },
+      {
+        "id": "lesson-34-change-something-for-something",
+        "en": "change something for something",
+        "ru": "обменять что-либо на что-либо",
+        "transcription": "/tʃeɪndʒ ˈsʌmθɪŋ fə ˈsʌmθɪŋ/",
+        "exampleEn": "I changed the jacket for a smaller size.",
+        "exampleRu": "Я поменяла куртку на размер поменьше."
+      },
+      {
+        "id": "lesson-34-self-catering",
+        "en": "self-catering",
+        "ru": "с возможностью готовить самостоятельно",
+        "transcription": "/ˌself ˈkeɪtərɪŋ/",
+        "exampleEn": "We booked a self-catering apartment.",
+        "exampleRu": "Мы забронировали квартиру с кухней для самостоятельного приготовления еды."
+      },
+      {
+        "id": "lesson-34-sea-view",
+        "en": "sea view",
+        "ru": "вид на море",
+        "transcription": "/ˈsiː vjuː/",
+        "exampleEn": "Our hotel room has a sea view.",
+        "exampleRu": "Из нашего гостиничного номера открывается вид на море."
+      },
+      {
+        "id": "lesson-34-reply",
+        "en": "reply",
+        "ru": "ответить; ответ",
+        "transcription": "/rɪˈplaɪ/",
+        "exampleEn": "Sorry I couldn’t reply sooner.",
+        "exampleRu": "Извини, что не смогла ответить раньше."
+      },
+      {
+        "id": "lesson-34-get-up-late",
+        "en": "get up late",
+        "ru": "поздно вставать",
+        "transcription": "/ɡet ʌp leɪt/",
+        "exampleEn": "I like getting up late on holiday.",
+        "exampleRu": "Мне нравится поздно вставать в отпуске."
+      },
+      {
+        "id": "lesson-34-be-delighted",
+        "en": "be delighted",
+        "ru": "быть очень довольным; радоваться",
+        "transcription": "/bi dɪˈlaɪtɪd/",
+        "exampleEn": "We’re delighted that we can come to dinner.",
+        "exampleRu": "Мы очень рады прийти на ужин."
+      }
+    ]
   }
 ];

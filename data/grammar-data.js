@@ -5642,5 +5642,615 @@ window.GRAMMAR_DATA = [
       }
     ],
     "persistCompletedAnswers": true
+  },
+  {
+    "id": "grammar-can-could-be-able-to",
+    "order": 13,
+    "title": "Can, could, and be able to: ability, possibility and permission",
+    "level": "B1",
+    "status": "available",
+    "page": "grammar-topic.html?id=grammar-can-could-be-able-to",
+    "passed": false,
+    "attempts": 0,
+    "linkedLessonId": "lesson-34",
+    "revealAnswersOnError": false,
+    "persistCompletedAnswers": true,
+    "lockOnPass": true,
+    "explanation": "Как говорить об умениях, возможности выполнить действие и просьбах в настоящем, прошлом, будущем и нереальных ситуациях. Выбор формы зависит от смысла и грамматического окружения.",
+    "formula": "can / can’t + V · could / couldn’t + V · be able to + V · was/were able to + V · will be able to + V · have/has been able to + V",
+    "glanceCards": [],
+    "anchorLinks": [],
+    "miniRules": [],
+    "tables": [],
+    "exampleGroups": [],
+    "commonMistakes": [],
+    "chapter": [
+      {
+        "id": "ability-start",
+        "type": "note",
+        "title": "Не начинай с формы — начни со значения",
+        "paragraphs": [
+          "Can, could и be able to могут обозначать способность или реальную возможность что-то сделать. Но can также выражает разрешение и просьбу, а can’t — уверенный отрицательный вывод: That can’t be right! («Не может быть!»). Поэтому нужно учитывать контекст.",
+          "В Present Simple для общей способности обычно говорим can. Be able to тоже возможно, но часто звучит формальнее. В других грамматических позициях (после to, модальных слов, have/has, will, -ing) необходима форма be able to.",
+          "Смотри не только на слово «мочь» по-русски, но и на то, означает ли оно умение, разовый успех, разрешение, реальную возможность или предположение."
+        ],
+        "examples": [
+          {
+            "en": "I [[can]] speak English.",
+            "ru": "Я [[умею]] говорить по-английски."
+          },
+          {
+            "en": "We [[were able to]] find the address.",
+            "ru": "Нам [[удалось]] найти адрес."
+          }
+        ]
+      },
+      {
+        "id": "ability-form",
+        "type": "table",
+        "title": "Формы по времени и грамматической конструкции",
+        "headers": [
+          "Ситуация",
+          "Типичная форма",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Настоящее: умение",
+            "can / can’t; am/is/are (not) able to",
+            "I can sew. / I am able to sew."
+          ],
+          [
+            "Прошлое: общее умение",
+            "could / couldn’t; was/were (not) able to",
+            "She could sew when she was young."
+          ],
+          [
+            "Прошлое: один конкретный успешный случай",
+            "was/were able to; managed to",
+            "We were able to book the last room."
+          ],
+          [
+            "Прошлое: не удалось / невозможно",
+            "couldn’t; wasn’t/weren’t able to",
+            "I couldn’t come to the party."
+          ],
+          [
+            "Будущее",
+            "will be able to; иногда can для реальной будущей возможности",
+            "I’ll be able to collect you tomorrow."
+          ],
+          [
+            "Present Perfect",
+            "have/has (never) been able to",
+            "I’ve never been able to swim well."
+          ],
+          [
+            "После want / need / would like / must",
+            "(to) be able to",
+            "I want to be able to drive. / You must be able to swim."
+          ],
+          [
+            "После предлогов и в -ing форме",
+            "being able to",
+            "I love being able to get up late."
+          ]
+        ]
+      },
+      {
+        "id": "ability-inflection",
+        "type": "formula",
+        "title": "Как строится выражение be able to",
+        "lines": [
+          "Present: subject + am / is / are + able to + V",
+          "Past: subject + was / were + able to + V",
+          "Future: subject + will + be able to + V",
+          "Present Perfect: subject + have / has + been able to + V",
+          "With another modal: modal + be able to + V",
+          "Infinitive: to be able to + V · -ing form: being able to + V"
+        ],
+        "examples": [
+          {
+            "en": "She [[is able to]] understand the instructions.",
+            "ru": "Она [[может]] понять инструкции."
+          },
+          {
+            "en": "I [[haven’t been able to]] reply sooner.",
+            "ru": "У меня [[не было возможности]] ответить раньше."
+          },
+          {
+            "en": "You [[must be able to]] speak three languages.",
+            "ru": "Ты [[должен уметь]] говорить на трёх языках."
+          }
+        ]
+      },
+      {
+        "id": "ability-now",
+        "type": "compare",
+        "title": "Can или am/is/are able to в настоящем",
+        "columns": [
+          {
+            "title": "can — обычный разговорный вариант",
+            "points": [
+              "Чаще говорим can, когда речь об умении сейчас или общей возможности.",
+              "Can одинаков для всех лиц: I can, she can, they can. После can нет to.",
+              "Вопрос: Can you…?; отрицание: can’t / cannot."
+            ],
+            "examples": [
+              {
+                "en": "My colleague [[can]] use this software.",
+                "ru": "Коллега [[умеет]] пользоваться этой программой."
+              }
+            ]
+          },
+          {
+            "title": "be able to — другая грамматическая форма",
+            "points": [
+              "I am able to / she is able to / they are able to — корректно, иногда чуть официальнее.",
+              "Be able to важно, когда can нельзя поставить из-за другого вспомогательного или модального глагола: must be able to.",
+              "Не говори «must can», «want to can» или «have can»."
+            ],
+            "examples": [
+              {
+                "en": "You [[need to be able to]] work independently.",
+                "ru": "Тебе [[нужно уметь]] работать самостоятельно."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ability-past",
+        "type": "compare",
+        "title": "Прошлое: умение вообще ≠ успех в конкретной ситуации",
+        "columns": [
+          {
+            "title": "Общее умение в прошлом",
+            "points": [
+              "Если человек обладал умением постоянно или регулярно, могли быть could и was/were able to.",
+              "Could особенно естественно для способностей в детстве и прошлом.",
+              "Для одного успешного действия нейтральнее was/were able to или managed to, а не утвердительное could."
+            ],
+            "examples": [
+              {
+                "en": "When I was ten, I [[could]] swim very well.",
+                "ru": "В десять лет я [[умел]] отлично плавать."
+              }
+            ]
+          },
+          {
+            "title": "Один случай: удалось / не удалось",
+            "points": [
+              "We were able to book a room — мы сумели забронировать номер в конкретный момент.",
+              "При отрицании для конкретной ситуации обычно возможны both couldn’t и wasn’t/weren’t able to.",
+              "У could есть и другие употребления: просьбы, предположения, условные ситуации. Не своди все случаи к прошедшему времени."
+            ],
+            "examples": [
+              {
+                "en": "Despite the queue, we [[were able to]] get tickets.",
+                "ru": "Несмотря на очередь, нам [[удалось]] купить билеты."
+              },
+              {
+                "en": "I [[couldn’t]] / [[wasn’t able to]] attend.",
+                "ru": "Я [[не смог]] прийти."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ability-future",
+        "type": "note",
+        "title": "Будущее и условные ситуации",
+        "paragraphs": [
+          "У can нет отдельной формы будущего времени: нельзя сказать *will can*. Используем will be able to. Однако can иногда совершенно естественно относится к будущему: If it’s sunny, we can have a picnic. Здесь речь о доступном варианте действий.",
+          "В первом условном предложении If it’s sunny, we can go / we’ll be able to go обе формы возможны, но немного различаются акцентом: can — доступный вариант, will be able to — будущая возможность.",
+          "Во втором условном предложении можно сказать If I had more time, I could help / I would be able to help. Здесь предполагаем воображаемое условие."
+        ],
+        "examples": [
+          {
+            "en": "I [[will be able to]] visit you next week.",
+            "ru": "Я [[смогу]] навестить тебя на следующей неделе."
+          },
+          {
+            "en": "If we had a bigger kitchen, we [[could]] cook together.",
+            "ru": "Если бы кухня была больше, мы [[могли бы]] готовить вместе."
+          }
+        ]
+      },
+      {
+        "id": "ability-polite",
+        "type": "table",
+        "title": "Разные значения can и could",
+        "headers": [
+          "Значение",
+          "Пример",
+          "Смысл"
+        ],
+        "rows": [
+          [
+            "Умение",
+            "She can drive.",
+            "Она умеет водить машину."
+          ],
+          [
+            "Разрешение",
+            "Can I sit here?",
+            "Можно мне здесь сесть?"
+          ],
+          [
+            "Вежливая просьба",
+            "Could you open the door?",
+            "Не могли бы вы открыть дверь? Could здесь не означает прошлое."
+          ],
+          [
+            "Отрицательный вывод",
+            "That can’t be John. He’s abroad.",
+            "Не может быть, чтобы это был Джон."
+          ],
+          [
+            "Гипотетическая возможность",
+            "I could come if I finished early.",
+            "Я мог бы прийти при определённом условии."
+          ]
+        ]
+      },
+      {
+        "id": "ability-decide",
+        "type": "decision",
+        "title": "Как выбрать правильную форму",
+        "items": [
+          {
+            "question": "Говорим об умении человека вообще в прошлом?",
+            "yes": "Обычно could; was/were able to тоже часто возможно.",
+            "no": "Проверь, произошло ли одно конкретное событие."
+          },
+          {
+            "question": "Это один состоявшийся успех в прошлом?",
+            "yes": "Обычно was/were able to или managed to.",
+            "no": "Перейди к грамматическому окружению."
+          },
+          {
+            "question": "Перед формой уже есть will, must, want to или have/has?",
+            "yes": "Используй подходящую форму be able to.",
+            "no": "При обычном умении в настоящем чаще can."
+          },
+          {
+            "question": "Это вежливая просьба, разрешение или вывод?",
+            "yes": "Могут требоваться can/could/can’t по значению, а не be able to.",
+            "no": "Посмотри на время и контекст предложения."
+          }
+        ]
+      },
+      {
+        "id": "ability-errors",
+        "type": "mistakes",
+        "title": "Типичные ошибки и как их избежать",
+        "items": [
+          {
+            "wrong": "I will can swim next year.",
+            "right": "I will be able to swim next year.",
+            "why": "После will нельзя ставить второй модальный глагол can."
+          },
+          {
+            "wrong": "You must can use a computer.",
+            "right": "You must be able to use a computer.",
+            "why": "После must нужна начальная форма be able to."
+          },
+          {
+            "wrong": "I have never could speak French.",
+            "right": "I have never been able to speak French.",
+            "why": "В Present Perfect используется have/has been able to."
+          },
+          {
+            "wrong": "We could book the last room yesterday.",
+            "right": "We were able to book the last room yesterday.",
+            "why": "Здесь речь об одном успешно завершённом действии в прошлом; нейтральная форма — were able to."
+          },
+          {
+            "wrong": "I hate not can understand the menu.",
+            "right": "I hate not being able to understand the menu.",
+            "why": "После hate в этой конструкции нужна -ing форма being able to."
+          },
+          {
+            "wrong": "That isn’t able to be right!",
+            "right": "That can’t be right!",
+            "why": "Здесь can’t выражает вывод «этого не может быть», а не физическую неспособность."
+          }
+        ]
+      },
+      {
+        "id": "ability-summary",
+        "type": "examples",
+        "title": "Короткое повторение перед практикой",
+        "items": [
+          {
+            "en": "She [[could]] dance well as a child.",
+            "ru": "В детстве она [[умела]] хорошо танцевать."
+          },
+          {
+            "en": "She [[was able to]] finish the race yesterday.",
+            "ru": "Вчера она [[смогла]] финишировать."
+          },
+          {
+            "en": "I [[want to be able to]] speak more confidently.",
+            "ru": "Я [[хочу научиться]] говорить увереннее."
+          },
+          {
+            "en": "[[Can]] I sit here?",
+            "ru": "[[Можно]] мне здесь сесть?"
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ability-practice-1",
+        "type": "exercise",
+        "title": "1 · Choose the form (meaning + grammar)",
+        "difficulty": "Easy",
+        "instructions": "Выбери единственную форму, которая грамматически подходит к предложению.",
+        "hideAnswersOnError": true,
+        "items": [
+          {
+            "id": "1",
+            "number": 1,
+            "input": "single",
+            "prompt": "I’d like ___ speak Italian confidently.",
+            "options": [
+              "can",
+              "to be able to",
+              "could"
+            ],
+            "answer": 1
+          },
+          {
+            "id": "2",
+            "number": 2,
+            "input": "single",
+            "prompt": "My cousin ___ read when she was four.",
+            "options": [
+              "could",
+              "will be able to",
+              "can to"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "3",
+            "number": 3,
+            "input": "single",
+            "prompt": "I have never ___ play the piano.",
+            "options": [
+              "could",
+              "been able to",
+              "can"
+            ],
+            "answer": 1
+          },
+          {
+            "id": "4",
+            "number": 4,
+            "input": "single",
+            "prompt": "That ___ be true! He’s in another country.",
+            "options": [
+              "isn’t able to",
+              "can’t",
+              "won’t be able to"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "ability-practice-2",
+        "type": "exercise",
+        "title": "2 · Complete the correct form",
+        "difficulty": "Medium",
+        "instructions": "Впиши нужную форму; смысл и время уже заданы контекстом.",
+        "hideAnswersOnError": true,
+        "items": [
+          {
+            "id": "1",
+            "number": 1,
+            "input": "gaps",
+            "segments": [
+              "By next summer, I will ",
+              " drive."
+            ],
+            "answers": [
+              [
+                "be able to"
+              ]
+            ],
+            "inputSize": "wide"
+          },
+          {
+            "id": "2",
+            "number": 2,
+            "input": "gaps",
+            "segments": [
+              "She hasn’t ",
+              " contact the company yet."
+            ],
+            "answers": [
+              [
+                "been able to"
+              ]
+            ],
+            "inputSize": "wide"
+          },
+          {
+            "id": "3",
+            "number": 3,
+            "input": "gaps",
+            "segments": [
+              "You need to ",
+              " work with customers."
+            ],
+            "answers": [
+              [
+                "be able to"
+              ]
+            ],
+            "inputSize": "wide"
+          },
+          {
+            "id": "4",
+            "number": 4,
+            "input": "gaps",
+            "segments": [
+              "I hate not ",
+              " relax at the weekend."
+            ],
+            "answers": [
+              [
+                "being able to"
+              ]
+            ],
+            "inputSize": "wide"
+          }
+        ]
+      },
+      {
+        "id": "ability-practice-3",
+        "type": "exercise",
+        "title": "3 · Which version is possible?",
+        "difficulty": "Advanced",
+        "instructions": "Выбери один вариант или отметь ✓, если подходят оба.",
+        "hideAnswersOnError": true,
+        "items": [
+          {
+            "id": "1",
+            "number": 1,
+            "input": "circle-or-tick",
+            "segments": [
+              "As a child, Sam ",
+              " read very quickly."
+            ],
+            "options": [
+              "could",
+              "was able to"
+            ],
+            "answer": "both"
+          },
+          {
+            "id": "2",
+            "number": 2,
+            "input": "circle-or-tick",
+            "segments": [
+              "We ",
+              " fix the computer after two hours yesterday."
+            ],
+            "options": [
+              "could",
+              "were able to"
+            ],
+            "answer": "1"
+          },
+          {
+            "id": "3",
+            "number": 3,
+            "input": "circle-or-tick",
+            "segments": [
+              "If we had a car, we ",
+              " visit more places."
+            ],
+            "options": [
+              "could",
+              "would be able to"
+            ],
+            "answer": "both"
+          },
+          {
+            "id": "4",
+            "number": 4,
+            "input": "circle-or-tick",
+            "segments": [
+              "You must ",
+              " understand the safety instructions."
+            ],
+            "options": [
+              "can",
+              "be able to"
+            ],
+            "answer": "1"
+          }
+        ]
+      },
+      {
+        "id": "ability-practice-4",
+        "type": "exercise",
+        "title": "4 · Rewrite using the target structure",
+        "difficulty": "Challenge",
+        "instructions": "Перепиши выделенную часть: впиши конкретную грамматическую конструкцию в пропуск.",
+        "hideAnswersOnError": true,
+        "items": [
+          {
+            "id": "1",
+            "number": 1,
+            "input": "gaps",
+            "segments": [
+              "I ",
+              " find a room yesterday, although every hotel was full."
+            ],
+            "answers": [
+              [
+                "was able to",
+                "managed to"
+              ]
+            ],
+            "inputSize": "wide"
+          },
+          {
+            "id": "2",
+            "number": 2,
+            "input": "gaps",
+            "segments": [
+              "I ",
+              " answer your email until now."
+            ],
+            "answers": [
+              [
+                "haven’t been able to",
+                "have not been able to"
+              ]
+            ],
+            "inputSize": "wide"
+          },
+          {
+            "id": "3",
+            "number": 3,
+            "input": "gaps",
+            "segments": [
+              "I’d like ",
+              " use this software by next year."
+            ],
+            "answers": [
+              [
+                "to be able to"
+              ]
+            ],
+            "inputSize": "wide"
+          },
+          {
+            "id": "4",
+            "number": 4,
+            "input": "gaps",
+            "segments": [
+              "That ",
+              " James; I’ve just seen him in another city!"
+            ],
+            "answers": [
+              [
+                "can’t be",
+                "cannot be"
+              ]
+            ],
+            "inputSize": "wide"
+          }
+        ]
+      }
+    ]
   }
 ];

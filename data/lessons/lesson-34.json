@@ -1,0 +1,421 @@
+{
+  "id": "lesson-34",
+  "number": 34,
+  "title": "Do it yourself",
+  "subtitle": "6B · can, could, and be able to · English File Intermediate Plus",
+  "status": "available",
+  "publishedAt": "2026-12-08",
+  "totalPoints": 11,
+  "vocabularyId": "vocab-lesson-34-ability-and-diy",
+  "grammarIds": [
+    "grammar-can-could-be-able-to"
+  ],
+  "notification": {
+    "enabled": true,
+    "version": 1
+  },
+  "blocks": [
+    {
+      "type": "section",
+      "title": "GRAMMAR can, could, and be able to",
+      "sectionNumber": 1,
+      "titleLead": "GRAMMAR",
+      "titleTail": "can, could, and be able to"
+    },
+    {
+      "type": "exercise",
+      "id": "6b-1a",
+      "title": "a Circle the correct form. Tick (✓) if both are correct.",
+      "instructions": "",
+      "inlineNumberedItems": true,
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "circle-or-tick",
+          "segments": [
+            "My mother ",
+            " sew really well when she was younger."
+          ],
+          "options": [
+            "could",
+            "was able to"
+          ],
+          "answer": "both",
+          "example": true
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "circle-or-tick",
+          "segments": [
+            "You need to ",
+            " forget your personal problems when you’re at work."
+          ],
+          "options": [
+            "can",
+            "be able to"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "circle-or-tick",
+          "segments": [
+            "Everyone in the office ",
+            " use the new software program."
+          ],
+          "options": [
+            "is able to",
+            "can"
+          ],
+          "answer": "both"
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "circle-or-tick",
+          "segments": [
+            "If it’s nice this evening, ",
+            " have a barbecue."
+          ],
+          "options": [
+            "we can",
+            "we’ll be able to"
+          ],
+          "answer": "both"
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "circle-or-tick",
+          "segments": [
+            "£30 for a salad and a mineral water? That ",
+            " be right!"
+          ],
+          "options": [
+            "can’t",
+            "isn’t able to"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "circle-or-tick",
+          "segments": [
+            "If your brother’s restaurant was nearer, we ",
+            " go more often."
+          ],
+          "options": [
+            "could",
+            "would be able to"
+          ],
+          "answer": "both"
+        },
+        {
+          "id": "7",
+          "number": 7,
+          "input": "circle-or-tick",
+          "segments": [
+            "To work for this company, you must ",
+            " speak three languages."
+          ],
+          "options": [
+            "can",
+            "be able to"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "8",
+          "number": 8,
+          "input": "circle-or-tick",
+          "segments": [
+            "We’re really sorry we ",
+            " come to your party."
+          ],
+          "options": [
+            "couldn’t",
+            "weren’t able to"
+          ],
+          "answer": "both"
+        },
+        {
+          "id": "9",
+          "number": 9,
+          "input": "circle-or-tick",
+          "segments": [
+            "I’ve never ",
+            " dance very well, but I’d love to learn."
+          ],
+          "options": [
+            "could",
+            "been able to"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "10",
+          "number": 10,
+          "input": "circle-or-tick",
+          "segments": [
+            "",
+            " pick me up at the airport?"
+          ],
+          "options": [
+            "Can you",
+            "Will you be able to"
+          ],
+          "answer": "both"
+        },
+        {
+          "id": "11",
+          "number": 11,
+          "input": "circle-or-tick",
+          "segments": [
+            "They wouldn’t give me a refund for the top, but I ",
+            " change it for a new one."
+          ],
+          "options": [
+            "could",
+            "was able to"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "12",
+          "number": 12,
+          "input": "circle-or-tick",
+          "segments": [
+            "I hate ",
+            " read a menu when I’m abroad."
+          ],
+          "options": [
+            "not can",
+            "not being able to"
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "6b-1b",
+      "title": "b Rewrite the highlighted sentences using the correct form of can or be able to. If both forms are possible, write two sentences.",
+      "instructions": "",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "example": true,
+          "exampleTarget": "Can I close the window?",
+          "contextParts": [
+            {
+              "text": "Is it OK if I close the window?",
+              "highlight": true
+            },
+            {
+              "text": " I’m really cold."
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "example": true,
+          "exampleTarget": "I can’t come to the party. / I won’t be able to come to the party.",
+          "contextParts": [
+            {
+              "text": "It isn’t possible for me to come to the party.",
+              "highlight": true
+            },
+            {
+              "text": " I’ll be on holiday."
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write the rewritten sentence(s)…",
+          "contextParts": [
+            {
+              "text": "Is it OK if I sit here?",
+              "highlight": true
+            },
+            {
+              "text": " It’s the only free seat."
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write the rewritten sentence(s)…",
+          "contextParts": [
+            {
+              "text": "It hasn’t been possible for me to reply sooner.",
+              "highlight": true
+            },
+            {
+              "text": " I’ve been very busy."
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write the rewritten sentence(s)…",
+          "contextParts": [
+            {
+              "text": "It wasn’t possible for her to finish the meal.",
+              "highlight": true
+            },
+            {
+              "text": " There was too much food."
+            }
+          ]
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write the rewritten sentence(s)…",
+          "contextParts": [
+            {
+              "text": "They’re staying in a self-catering apartment. "
+            },
+            {
+              "text": "They want to have the possibility of cooking their own meals.",
+              "highlight": true
+            }
+          ]
+        },
+        {
+          "id": "7",
+          "number": 7,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write the rewritten sentence(s)…",
+          "contextParts": [
+            {
+              "text": "I’m sure that isn’t John.",
+              "highlight": true
+            },
+            {
+              "text": " He’s on holiday."
+            }
+          ]
+        },
+        {
+          "id": "8",
+          "number": 8,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write the rewritten sentence(s)…",
+          "contextParts": [
+            {
+              "text": "We’re delighted that it is possible for us to come to dinner.",
+              "highlight": true
+            },
+            {
+              "text": " We’re looking forward to it."
+            }
+          ]
+        },
+        {
+          "id": "9",
+          "number": 9,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write the rewritten sentence(s)…",
+          "contextParts": [
+            {
+              "text": "I love having the possibility of getting up late in the holidays.",
+              "highlight": true
+            },
+            {
+              "text": " I usually start work at eight o’clock."
+            }
+          ]
+        },
+        {
+          "id": "10",
+          "number": 10,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write the rewritten sentence(s)…",
+          "contextParts": [
+            {
+              "text": "We managed to book a room with a sea view.",
+              "highlight": true
+            },
+            {
+              "text": " It was the last one available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "6b-1c",
+      "title": "c Answer the questions about you.",
+      "instructions": "",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "input": "textarea",
+          "scored": false,
+          "prompt": "What could you do really well as a child?",
+          "placeholder": "Your answer…"
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "textarea",
+          "scored": false,
+          "prompt": "What couldn’t you do?",
+          "placeholder": "Your answer…"
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "textarea",
+          "scored": false,
+          "prompt": "What can you do really well now?",
+          "placeholder": "Your answer…"
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "textarea",
+          "scored": false,
+          "prompt": "What can’t you do?",
+          "placeholder": "Your answer…"
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "textarea",
+          "scored": false,
+          "prompt": "What would you like to be able to do in the future?",
+          "placeholder": "Your answer…"
+        }
+      ]
+    }
+  ]
+}
