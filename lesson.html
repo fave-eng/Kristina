@@ -115,9 +115,9 @@
             const exercise = root.querySelector(`[data-task="${esc(block.id)}"]`);
             if (!exercise) continue;
 
-            // image-spelling-grid already renders item.image inside each card in app.js.
-            // Do not inject the same image a second time here.
-            if (block.layout === 'image-spelling-grid') continue;
+            // These layouts already render each image beside its answer in app.js.
+            // Avoid injecting a duplicate into the existing item.
+            if (block.layout === 'image-spelling-grid' || block.layout === 'photo-sentence-grid') continue;
 
             if (block.layout === 'media-list') exercise.classList.add('exercise-layout-media-list');
 
