@@ -5057,5 +5057,590 @@ window.GRAMMAR_DATA = [
         ]
       }
     ]
+  },
+  {
+    "id": "grammar-obligation-necessity-prohibition-advice",
+    "order": 12,
+    "title": "Obligation, necessity, prohibition and advice",
+    "level": "B1",
+    "status": "available",
+    "page": "grammar-topic.html?id=grammar-obligation-necessity-prohibition-advice",
+    "passed": false,
+    "attempts": 0,
+    "linkedLessonId": "lesson-33",
+    "revealAnswersOnError": false,
+    "lockOnPass": true,
+    "explanation": "Различаем обязательность, практическую необходимость, запрет, отсутствие обязанности и рекомендацию. Главное — не путать mustn’t (нельзя) и don’t have to / needn’t (необязательно).",
+    "formula": "must / mustn’t + V · have/has to + V · need to + V · needn’t + V · should / shouldn’t + V · ought to + V",
+    "glanceCards": [],
+    "anchorLinks": [],
+    "miniRules": [],
+    "tables": [],
+    "exampleGroups": [],
+    "commonMistakes": [],
+    "chapter": [
+      {
+        "id": "modal-meaning",
+        "type": "note",
+        "title": "Сначала определяем смысл: что именно говорящий хочет сказать?",
+        "paragraphs": [
+          "В этой теме важно различать четыре значения: обязанность (обязательно сделать), необходимость (нужно для цели), запрет (делать нельзя) и совет (лучше сделать или не делать). От выбора значения зависит модальная конструкция.",
+          "Сравни одну ситуацию: You must stop — остановиться обязательно; You mustn’t stop — останавливаться запрещено; You don’t have to stop — останавливаться необязательно; You should stop — лучше остановиться. Одно отрицание полностью меняет смысл.",
+          "Модальные конструкции здесь относятся не только к правилам: так можно выражать личную настойчивую рекомендацию, требования ситуации или просто отсутствие необходимости."
+        ],
+        "examples": [
+          {
+            "en": "You [[mustn’t]] park here.",
+            "ru": "Здесь [[нельзя]] парковаться."
+          },
+          {
+            "en": "You [[don’t have to]] pay now.",
+            "ru": "Сейчас [[необязательно]] платить."
+          }
+        ]
+      },
+      {
+        "id": "modal-map",
+        "type": "table",
+        "title": "Карта значений: как выбрать подходящую форму",
+        "headers": [
+          "Что ты хочешь сказать",
+          "Формы",
+          "Ситуация"
+        ],
+        "rows": [
+          [
+            "Обязанность / правило",
+            "must; have to; need to",
+            "You have to wear a helmet here. — Здесь нужно носить каску."
+          ],
+          [
+            "Необходимость для конкретной цели",
+            "need to; have to",
+            "I need to buy milk. — Мне нужно купить молоко."
+          ],
+          [
+            "Запрет",
+            "mustn’t / must not",
+            "You mustn’t touch that wire. — Нельзя трогать этот провод."
+          ],
+          [
+            "Отсутствие обязанности",
+            "don’t / doesn’t have to; don’t / doesn’t need to; needn’t",
+            "You don’t have to leave. — Можешь остаться; уходить необязательно."
+          ],
+          [
+            "Совет / рекомендация",
+            "should / shouldn’t; ought to / oughtn’t to",
+            "You should speak to the manager. — Тебе стоит поговорить с менеджером."
+          ],
+          [
+            "Сильная рекомендация",
+            "must; have to (разговорное)",
+            "You must try the soup! — Обязательно попробуй суп!"
+          ]
+        ]
+      },
+      {
+        "id": "modal-forms",
+        "type": "table",
+        "title": "Формы: после каких слов ставится to?",
+        "headers": [
+          "Форма",
+          "Утверждение",
+          "Отрицание",
+          "Вопрос"
+        ],
+        "rows": [
+          [
+            "must + V",
+            "You must leave.",
+            "You mustn’t leave.",
+            "Must I leave? (формально / довольно редко)"
+          ],
+          [
+            "have to + V",
+            "She has to work.",
+            "She doesn’t have to work.",
+            "Does she have to work?"
+          ],
+          [
+            "need to + V",
+            "I need to go.",
+            "I don’t need to go.",
+            "Do I need to go?"
+          ],
+          [
+            "should + V",
+            "We should call.",
+            "We shouldn’t call.",
+            "Should we call?"
+          ],
+          [
+            "ought to + V",
+            "You ought to rest.",
+            "You oughtn’t to worry.",
+            "Ought I to tell him? (редко; обычно Should I…?)"
+          ],
+          [
+            "needn’t + V",
+            "—",
+            "You needn’t hurry.",
+            "Need I hurry? (BrE, формально)"
+          ]
+        ],
+        "note": "V = основная форма глагола без to. После must, mustn’t, should, shouldn’t и needn’t не ставим to. После have to, need to и ought to — ставим."
+      },
+      {
+        "id": "modal-prohibition",
+        "type": "compare",
+        "title": "Самое важное различие: mustn’t ≠ don’t have to",
+        "columns": [
+          {
+            "title": "mustn’t — запрет",
+            "points": [
+              "Действие запрещено. Это не просто совет и не отсутствие необходимости.",
+              "Не заменяй на don’t have to: смысл станет противоположным."
+            ],
+            "examples": [
+              {
+                "en": "You [[mustn’t]] enter this room.",
+                "ru": "Тебе [[нельзя]] входить в эту комнату."
+              },
+              {
+                "en": "Visitors [[mustn’t]] feed the animals.",
+                "ru": "Посетителям [[запрещено]] кормить животных."
+              }
+            ]
+          },
+          {
+            "title": "don’t have to / needn’t — необязательно",
+            "points": [
+              "Действие разрешено, но не требуется. Можно сделать по желанию.",
+              "Don’t need to имеет близкий смысл. Needn’t + V особенно характерно для BrE."
+            ],
+            "examples": [
+              {
+                "en": "You [[don’t have to]] book a table.",
+                "ru": "[[Необязательно]] бронировать столик."
+              },
+              {
+                "en": "You [[needn’t]] bring any food.",
+                "ru": "Тебе [[не нужно]] приносить еду."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "modal-obligation",
+        "type": "compare",
+        "title": "must, have to и need to: похожи, но не всегда взаимозаменяемы",
+        "columns": [
+          {
+            "title": "Must — настоятельность, правило, важность",
+            "points": [
+              "Часто выражает строгую обязанность или настойчивое мнение говорящего: You must be careful.",
+              "Для правил и обязательных инструкций must тоже естественно: All passengers must wear seat belts.",
+              "В разговоре must нередко звучит эмоциональнее: You must try this cake!"
+            ],
+            "examples": [
+              {
+                "en": "I [[must]] remember to call her.",
+                "ru": "Мне обязательно нужно помнить о звонке."
+              },
+              {
+                "en": "You [[must]] see this film!",
+                "ru": "Ты обязательно должен посмотреть этот фильм!"
+              }
+            ]
+          },
+          {
+            "title": "Have to / need to — обстоятельства и необходимость",
+            "points": [
+              "Have to часто подчёркивает требования обстоятельств или правил, но это не абсолютная граница: must тоже подходит для внешнего правила.",
+              "Need to часто выделяет практическую необходимость для результата: I need to finish this today.",
+              "В повседневном разговорном английском have to обычно чаще, чем must, для обычных обязанностей."
+            ],
+            "examples": [
+              {
+                "en": "I [[have to]] work this weekend.",
+                "ru": "Мне приходится работать в эти выходные."
+              },
+              {
+                "en": "We [[need to]] buy some water.",
+                "ru": "Нам нужно купить воды."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "modal-advice",
+        "type": "compare",
+        "title": "Should / ought to — совет, а не строгая обязанность",
+        "columns": [
+          {
+            "title": "should / shouldn’t",
+            "points": [
+              "Объясняет, что разумно, полезно или правильно в ситуации.",
+              "Shouldn’t — совет не делать, а mustn’t — запрет.",
+              "После should и shouldn’t сразу идёт базовая форма без to."
+            ],
+            "examples": [
+              {
+                "en": "You [[should]] check the bill.",
+                "ru": "Тебе стоит проверить счёт."
+              },
+              {
+                "en": "You [[shouldn’t]] eat so late.",
+                "ru": "Тебе лучше не есть так поздно."
+              }
+            ]
+          },
+          {
+            "title": "ought to / oughtn’t to",
+            "points": [
+              "Близко к should; часто связано с тем, как правильно поступить.",
+              "Ought to реже, чем should, особенно в вопросах и отрицаниях.",
+              "После ought требуется to, после oughtn’t тоже остаётся to."
+            ],
+            "examples": [
+              {
+                "en": "You [[ought to]] apologise.",
+                "ru": "Тебе следует извиниться."
+              },
+              {
+                "en": "You [[oughtn’t to]] speak like that.",
+                "ru": "Не следует так разговаривать."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "modal-time",
+        "type": "table",
+        "title": "Время: почему must не превращается в musted",
+        "headers": [
+          "Время",
+          "Как выразить необходимость",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Настоящее",
+            "must / have to / need to",
+            "She has to wear a uniform. — Ей нужно носить форму."
+          ],
+          [
+            "Прошедшее",
+            "had to / needed to",
+            "She had to leave early yesterday. — Вчера ей пришлось уйти рано."
+          ],
+          [
+            "Будущее",
+            "will have to / will need to",
+            "We’ll have to pay tomorrow. — Завтра нам придётся заплатить."
+          ],
+          [
+            "Отсутствие необходимости в прошлом",
+            "didn’t have to / didn’t need to",
+            "I didn’t have to work on Sunday. — Мне не нужно было работать в воскресенье."
+          ]
+        ],
+        "note": "Обычного прошедшего времени must в значении «пришлось» нет. Для прошедшей обязанности говорим had to; после did/didn’t употребляется have to / need to, а не had to / needed to."
+      },
+      {
+        "id": "modal-context",
+        "type": "note",
+        "title": "Разница в контексте: обязательность, настойчивый совет, моральная оценка",
+        "paragraphs": [
+          "«I have to call Mum» — возможно, обстоятельства обязывают. «I must call Mum» — говорящий сам подчёркивает важность. Оба варианта могут быть правильными, если контекст позволяет.",
+          "«You should try the seafood» — обычная рекомендация. «You must try the seafood!» или разговорное «You have to try the seafood!» — сильная восторженная рекомендация, а не юридическая обязанность.",
+          "«You oughtn’t to speak rudely» и «You shouldn’t speak rudely» сообщают, что это неправильно. «You mustn’t speak» означало бы настоящий запрет говорить."
+        ],
+        "examples": [
+          {
+            "en": "You [[should]] try the seafood.",
+            "ru": "Тебе стоит попробовать морепродукты."
+          },
+          {
+            "en": "You [[must]] try the seafood!",
+            "ru": "Обязательно попробуй морепродукты!"
+          }
+        ]
+      },
+      {
+        "id": "modal-errors",
+        "type": "mistakes",
+        "title": "Типичные ошибки",
+        "items": [
+          {
+            "wrong": "You must to pay.",
+            "right": "You must pay.",
+            "why": "После must основная форма глагола без to."
+          },
+          {
+            "wrong": "She don’t have to wear a uniform.",
+            "right": "She doesn’t have to wear a uniform.",
+            "why": "Have to образует отрицание через do/does/did. Для she в Present Simple — doesn’t."
+          },
+          {
+            "wrong": "You mustn’t pay if you don’t want to.",
+            "right": "You don’t have to pay if you don’t want to.",
+            "why": "Если платить можно, но необязательно, это отсутствие обязанности, а не запрет."
+          },
+          {
+            "wrong": "He musted go to work yesterday.",
+            "right": "He had to go to work yesterday.",
+            "why": "Must не образует прошедшее время по модели -ed."
+          },
+          {
+            "wrong": "You ought go home.",
+            "right": "You ought to go home.",
+            "why": "После ought употребляется to."
+          },
+          {
+            "wrong": "You needn’t to wait.",
+            "right": "You needn’t wait.",
+            "why": "Модальное needn’t в BrE требует инфинитив без to. Другая конструкция: You don’t need to wait."
+          }
+        ]
+      },
+      {
+        "id": "modal-decision",
+        "type": "decision",
+        "title": "Как выбрать конструкцию в упражнении",
+        "items": [
+          {
+            "question": "Действие запрещено?",
+            "yes": "Выбери mustn’t / must not + V.",
+            "no": "Проверь, требуется ли действие вообще."
+          },
+          {
+            "question": "Действие необязательно?",
+            "yes": "Выбери don’t have to / don’t need to + V или needn’t + V.",
+            "no": "Проверь, это требование или только рекомендация."
+          },
+          {
+            "question": "Это совет, а не правило?",
+            "yes": "Обычно should / ought to. Для совета не делать — shouldn’t / oughtn’t to.",
+            "no": "Если действие обязательно, обычно must / have to / need to."
+          },
+          {
+            "question": "Речь о том, что пришлось сделать вчера?",
+            "yes": "Had to / needed to + V, а не musted.",
+            "no": "Проверь форму подлежащего и наличие to после выбранного слова."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "modal-practice-1",
+        "type": "exercise",
+        "title": "1 · Meaning: what does the sentence express?",
+        "difficulty": "Easy",
+        "instructions": "Выбери значение модальной конструкции в контексте.",
+        "items": [
+          {
+            "id": "1",
+            "input": "single",
+            "prompt": "You mustn’t park here.",
+            "options": [
+              "Это запрещено.",
+              "Это необязательно.",
+              "Это совет."
+            ],
+            "answer": 0
+          },
+          {
+            "id": "2",
+            "input": "single",
+            "prompt": "You don’t have to stay until six.",
+            "options": [
+              "Оставаться запрещено.",
+              "Оставаться необязательно.",
+              "Остаться необходимо."
+            ],
+            "answer": 1
+          },
+          {
+            "id": "3",
+            "input": "single",
+            "prompt": "You should check the receipt.",
+            "options": [
+              "Совет",
+              "Запрет",
+              "Необходимость из-за расписания"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "4",
+            "input": "single",
+            "prompt": "We have to wear safety helmets.",
+            "options": [
+              "Обязанность",
+              "Отсутствие обязанности",
+              "Совет по вкусу"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "modal-practice-2",
+        "type": "exercise",
+        "title": "2 · Build the correct form",
+        "difficulty": "Medium",
+        "instructions": "Впиши пропущенную форму; следи за to и временем.",
+        "items": [
+          {
+            "id": "1",
+            "input": "text",
+            "prompt": "She ___ wear a uniform at work. (have to; present)",
+            "acceptedAnswers": [
+              "has to"
+            ]
+          },
+          {
+            "id": "2",
+            "input": "text",
+            "prompt": "You ___ touch the machinery. It is dangerous. (prohibition)",
+            "acceptedAnswers": [
+              "mustn’t",
+              "must not"
+            ]
+          },
+          {
+            "id": "3",
+            "input": "text",
+            "prompt": "I ___ go to the doctor yesterday. (past necessity)",
+            "acceptedAnswers": [
+              "had to",
+              "needed to"
+            ]
+          },
+          {
+            "id": "4",
+            "input": "text",
+            "prompt": "You ___ wait for me; I can find my own way. (no necessity)",
+            "acceptedAnswers": [
+              "needn’t",
+              "need not",
+              "don’t have to",
+              "do not have to",
+              "don’t need to",
+              "do not need to"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "modal-practice-3",
+        "type": "exercise",
+        "title": "3 · Choose from context",
+        "difficulty": "Hard",
+        "instructions": "Внимательно читай ситуацию: запрет, совет и необязательность различаются.",
+        "items": [
+          {
+            "id": "1",
+            "input": "single",
+            "prompt": "Visitors ___ feed the animals. The notice says NO FEEDING.",
+            "options": [
+              "mustn’t",
+              "don’t have to",
+              "should"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "2",
+            "input": "single",
+            "prompt": "The bill includes service, so you ___ leave a tip.",
+            "options": [
+              "mustn’t",
+              "don’t have to",
+              "must"
+            ],
+            "answer": 1
+          },
+          {
+            "id": "3",
+            "input": "single",
+            "prompt": "You ___ see that exhibition – I absolutely loved it!",
+            "options": [
+              "must",
+              "needn’t",
+              "mustn’t"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "4",
+            "input": "single",
+            "prompt": "My brother ___ take a taxi yesterday because the buses had stopped.",
+            "options": [
+              "must",
+              "had to",
+              "has to"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "modal-practice-4",
+        "type": "exercise",
+        "title": "4 · Rewrite without changing the meaning",
+        "difficulty": "Hard",
+        "instructions": "Напиши только пропущенную конструкцию. Следи за смыслом отрицания.",
+        "items": [
+          {
+            "id": "1",
+            "input": "text",
+            "prompt": "It isn’t necessary to buy a ticket. → You ___ buy a ticket.",
+            "acceptedAnswers": [
+              "don’t have to",
+              "do not have to",
+              "don’t need to",
+              "do not need to",
+              "needn’t",
+              "need not"
+            ]
+          },
+          {
+            "id": "2",
+            "input": "text",
+            "prompt": "It is forbidden to use phones here. → You ___ use phones here.",
+            "acceptedAnswers": [
+              "mustn’t",
+              "must not"
+            ]
+          },
+          {
+            "id": "3",
+            "input": "text",
+            "prompt": "I think it’s a good idea for her to rest. → She ___ rest.",
+            "acceptedAnswers": [
+              "should",
+              "ought to"
+            ]
+          },
+          {
+            "id": "4",
+            "input": "text",
+            "prompt": "It was necessary for us to leave early yesterday. → We ___ leave early yesterday.",
+            "acceptedAnswers": [
+              "had to",
+              "needed to"
+            ]
+          }
+        ]
+      }
+    ],
+    "persistCompletedAnswers": true
   }
 ];

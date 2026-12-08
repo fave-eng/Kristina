@@ -1,0 +1,1119 @@
+{
+  "id": "lesson-33",
+  "number": 33,
+  "title": "What the waiter really thinks · 6A (continued)",
+  "subtitle": "Vocabulary at a restaurant · Pronunciation: word pairs with and · Obligation, necessity, prohibition and advice · WB pp. 41–42",
+  "status": "available",
+  "publishedAt": "2026-12-08",
+  "totalPoints": 38,
+  "vocabularyId": "vocab-lesson-33-restaurant-and-obligation",
+  "grammarIds": [
+    "grammar-obligation-necessity-prohibition-advice"
+  ],
+  "notification": {
+    "enabled": true,
+    "version": 1
+  },
+  "blocks": [
+    {
+      "type": "section",
+      "title": "VOCABULARY at a restaurant",
+      "sectionNumber": 1,
+      "titleLead": "VOCABULARY",
+      "titleTail": "at a restaurant"
+    },
+    {
+      "type": "exercise",
+      "id": "6a-1d",
+      "title": "d Complete the text with the verbs from the list.",
+      "instructions": "",
+      "hideAnswersOnError": true,
+      "layout": "continuous-gaps",
+      "paragraphs": [
+        [
+          "Some friends ",
+          {
+            "type": "gap",
+            "id": "1",
+            "example": true,
+            "answer": "recommended"
+          },
+          " a dish for us to try while we were on holiday: lobster stew. The restaurant our friends usually go to was full, so we ",
+          {
+            "type": "gap",
+            "id": "2",
+            "input": "select",
+            "options": [
+              "asked for",
+              "booked",
+              "carried",
+              "cleared",
+              "left",
+              "poured",
+              "ordered",
+              "recommended",
+              "sent back",
+              "served",
+              "took",
+              "tried"
+            ],
+            "answer": "booked",
+            "width": "medium"
+          },
+          " a table at a different restaurant. When we arrived, the waiter showed us to our table, but it hadn’t been cleaned. He ",
+          {
+            "type": "gap",
+            "id": "3",
+            "input": "select",
+            "options": [
+              "asked for",
+              "booked",
+              "carried",
+              "cleared",
+              "left",
+              "poured",
+              "ordered",
+              "recommended",
+              "sent back",
+              "served",
+              "took",
+              "tried"
+            ],
+            "answer": "cleared",
+            "width": "medium"
+          },
+          " the table for us and ",
+          {
+            "type": "gap",
+            "id": "4",
+            "input": "select",
+            "options": [
+              "asked for",
+              "booked",
+              "carried",
+              "cleared",
+              "left",
+              "poured",
+              "ordered",
+              "recommended",
+              "sent back",
+              "served",
+              "took",
+              "tried"
+            ],
+            "answer": "took",
+            "width": "medium"
+          },
+          " our drinks order. Then he disappeared for ages. He ",
+          {
+            "type": "gap",
+            "id": "5",
+            "input": "select",
+            "options": [
+              "asked for",
+              "booked",
+              "carried",
+              "cleared",
+              "left",
+              "poured",
+              "ordered",
+              "recommended",
+              "sent back",
+              "served",
+              "took",
+              "tried"
+            ],
+            "answer": "served",
+            "width": "medium"
+          },
+          " all the other customers before he brought us our drinks. He ",
+          {
+            "type": "gap",
+            "id": "6",
+            "input": "select",
+            "options": [
+              "asked for",
+              "booked",
+              "carried",
+              "cleared",
+              "left",
+              "poured",
+              "ordered",
+              "recommended",
+              "sent back",
+              "served",
+              "took",
+              "tried"
+            ],
+            "answer": "poured",
+            "width": "medium"
+          },
+          " the wine, and we ",
+          {
+            "type": "gap",
+            "id": "7",
+            "input": "select",
+            "options": [
+              "asked for",
+              "booked",
+              "carried",
+              "cleared",
+              "left",
+              "poured",
+              "ordered",
+              "recommended",
+              "sent back",
+              "served",
+              "took",
+              "tried"
+            ],
+            "answer": "ordered",
+            "width": "medium"
+          },
+          " our food. When we ",
+          {
+            "type": "gap",
+            "id": "8",
+            "input": "select",
+            "options": [
+              "asked for",
+              "booked",
+              "carried",
+              "cleared",
+              "left",
+              "poured",
+              "ordered",
+              "recommended",
+              "sent back",
+              "served",
+              "took",
+              "tried"
+            ],
+            "answer": "tried",
+            "width": "medium"
+          },
+          " the wine, it tasted like vinegar, so we ",
+          {
+            "type": "gap",
+            "id": "9",
+            "input": "split",
+            "answers": [
+              "sent",
+              "back"
+            ],
+            "middle": " it ",
+            "width": "medium"
+          },
+          " and ordered some water instead. Eventually our food arrived. The waiter ",
+          {
+            "type": "gap",
+            "id": "10",
+            "input": "select",
+            "options": [
+              "asked for",
+              "booked",
+              "carried",
+              "cleared",
+              "left",
+              "poured",
+              "ordered",
+              "recommended",
+              "sent back",
+              "served",
+              "took",
+              "tried"
+            ],
+            "answer": "carried",
+            "width": "medium"
+          },
+          " the tray with the lobster stew to our table, but he fell before he reached us. The boiling hot stew went all over my son’s chair – luckily, he was in the toilets at the time. We ",
+          {
+            "type": "gap",
+            "id": "11",
+            "input": "select",
+            "options": [
+              "asked for",
+              "booked",
+              "carried",
+              "cleared",
+              "left",
+              "poured",
+              "ordered",
+              "recommended",
+              "sent back",
+              "served",
+              "took",
+              "tried"
+            ],
+            "answer": "asked for",
+            "width": "medium"
+          },
+          " the bill, ",
+          {
+            "type": "gap",
+            "id": "12",
+            "input": "select",
+            "options": [
+              "asked for",
+              "booked",
+              "carried",
+              "cleared",
+              "left",
+              "poured",
+              "ordered",
+              "recommended",
+              "sent back",
+              "served",
+              "took",
+              "tried"
+            ],
+            "answer": "left",
+            "width": "medium"
+          },
+          " no tip, and almost ran out of the restaurant."
+        ]
+      ],
+      "wordBank": [
+        "asked for",
+        "booked",
+        "carried",
+        "cleared",
+        "left",
+        "poured",
+        "ordered",
+        "recommended",
+        "sent back",
+        "served",
+        "took",
+        "tried"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "6a-1e",
+      "title": "e Answer the questions about you.",
+      "instructions": "What do you put on the table when…?",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "prompt": "you’re eating alone",
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Your answer…"
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "prompt": "you’re having lunch with your family",
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Your answer…"
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "prompt": "you invite a guest to dinner",
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Your answer…"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "6a-reading",
+      "title": "VOCABULARY FROM READING",
+      "instructions": "Complete the sentences with a word from the list.",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "example": true,
+          "exampleMode": "gaps",
+          "showExampleNumber": true,
+          "segments": [
+            "I sent my chicken back because it was ",
+            ". It was still pink in the middle."
+          ],
+          "exampleAnswers": [
+            "undercooked"
+          ]
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "select",
+          "segments": [
+            "The waiter was really ",
+            " that night because three other members of staff were ill."
+          ],
+          "options": [
+            "overcooked",
+            "overworked",
+            "undercooked",
+            "understaffed"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "select",
+          "segments": [
+            "My vegetables were ",
+            ". They were soft, and they didn’t taste of anything."
+          ],
+          "options": [
+            "overcooked",
+            "overworked",
+            "undercooked",
+            "understaffed"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "select",
+          "segments": [
+            "There aren’t enough waiters in that restaurant. They’re ",
+            "."
+          ],
+          "options": [
+            "overcooked",
+            "overworked",
+            "undercooked",
+            "understaffed"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordBank": [
+        "overcooked",
+        "overworked",
+        "undercooked",
+        "understaffed"
+      ],
+      "inlineNumberedItems": true
+    },
+    {
+      "type": "section",
+      "title": "PRONUNCIATION word pairs with and",
+      "sectionNumber": 2,
+      "titleLead": "PRONUNCIATION",
+      "titleTail": "word pairs with and"
+    },
+    {
+      "type": "exercise",
+      "id": "6a-2a",
+      "title": "a Match the words to make word pairs.",
+      "instructions": "",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "example": true,
+          "exampleTextOnly": true,
+          "prompt": "bacon — b (and eggs)"
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "example": false,
+          "input": "select",
+          "segments": [
+            "ice — ",
+            ""
+          ],
+          "options": [
+            "a and fork",
+            "b and eggs",
+            "c and cream",
+            "d and lemon",
+            "e and biscuits",
+            "f and sugar"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "example": false,
+          "input": "select",
+          "segments": [
+            "knife — ",
+            ""
+          ],
+          "options": [
+            "a and fork",
+            "b and eggs",
+            "c and cream",
+            "d and lemon",
+            "e and biscuits",
+            "f and sugar"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "example": false,
+          "input": "select",
+          "segments": [
+            "milk — ",
+            ""
+          ],
+          "options": [
+            "a and fork",
+            "b and eggs",
+            "c and cream",
+            "d and lemon",
+            "e and biscuits",
+            "f and sugar"
+          ],
+          "answer": 4
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "example": false,
+          "input": "select",
+          "segments": [
+            "strawberries — ",
+            ""
+          ],
+          "options": [
+            "a and fork",
+            "b and eggs",
+            "c and cream",
+            "d and lemon",
+            "e and biscuits",
+            "f and sugar"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "example": false,
+          "input": "select",
+          "segments": [
+            "tea — ",
+            ""
+          ],
+          "options": [
+            "a and fork",
+            "b and eggs",
+            "c and cream",
+            "d and lemon",
+            "e and biscuits",
+            "f and sugar"
+          ],
+          "answer": 5
+        }
+      ],
+      "wordBanks": [
+        {
+          "label": "a–f",
+          "words": [
+            "a and fork",
+            "b and eggs",
+            "c and cream",
+            "d and lemon",
+            "e and biscuits",
+            "f and sugar"
+          ]
+        }
+      ],
+      "inlineNumberedItems": true
+    },
+    {
+      "type": "audio",
+      "id": "6a-2b-audio",
+      "title": "b 6.1 Listen and check. Then listen again and repeat the phrases.",
+      "audio": "audio/EnglishFile_4e_Intermediate_Plus_WB_6.1.mp3",
+      "response": false
+    },
+    {
+      "type": "exercise",
+      "id": "6a-2c",
+      "title": "c 6.2 Listen and complete the sentences.",
+      "instructions": "",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "example": true,
+          "exampleMode": "gaps",
+          "showExampleNumber": true,
+          "segments": [
+            "Can you pass the ",
+            ", please?"
+          ],
+          "exampleAnswers": [
+            "salt and pepper"
+          ]
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "gaps",
+          "segments": [
+            "Let’s have ",
+            " for lunch."
+          ],
+          "answers": [
+            ""
+          ],
+          "scored": false
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "gaps",
+          "segments": [
+            "Would you like some ",
+            " with your meal?"
+          ],
+          "answers": [
+            ""
+          ],
+          "scored": false
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "gaps",
+          "segments": [
+            "Have you put ",
+            " on the salad?"
+          ],
+          "answers": [
+            ""
+          ],
+          "scored": false
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "gaps",
+          "segments": [
+            "Would you like a mug or a ",
+            " for your tea?"
+          ],
+          "answers": [
+            ""
+          ],
+          "scored": false
+        }
+      ],
+      "audio": "audio/EnglishFile_4e_Intermediate_Plus_WB_6.2.mp3",
+      "inlineNumberedItems": true
+    },
+    {
+      "type": "audio",
+      "id": "6a-2d-audio",
+      "title": "d 6.2 Listen again and repeat the sentences.",
+      "audio": "audio/EnglishFile_4e_Intermediate_Plus_WB_6.2.mp3",
+      "response": false
+    },
+    {
+      "type": "section",
+      "title": "GRAMMAR obligation, necessity, prohibition, advice",
+      "sectionNumber": 3,
+      "titleLead": "GRAMMAR",
+      "titleTail": "obligation, necessity, prohibition, advice"
+    },
+    {
+      "type": "exercise",
+      "id": "6a-3a",
+      "title": "a Match the highlighted phrases in 1–7 to their meaning in a–g.",
+      "instructions": "",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "example": true,
+          "exampleMode": "gaps",
+          "showExampleNumber": true,
+          "segments": [
+            "You don’t have to get a visa if you’re an EU citizen. — ",
+            ""
+          ],
+          "exampleAnswers": [
+            "b"
+          ]
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "select",
+          "segments": [
+            "You [[have to]] pay for your drinks when the waiter brings them to your table. — ",
+            ""
+          ],
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g"
+          ],
+          "answer": 0,
+          "markedSegments": true
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "select",
+          "segments": [
+            "You [[ought to]] go to the doctor’s if you aren’t feeling well. — ",
+            ""
+          ],
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g"
+          ],
+          "answer": 5,
+          "markedSegments": true
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "select",
+          "segments": [
+            "You [[shouldn’t]] have a big meal late at night. — ",
+            ""
+          ],
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g"
+          ],
+          "answer": 6,
+          "markedSegments": true
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "select",
+          "segments": [
+            "You [[needn’t]] take an umbrella. It isn’t raining. — ",
+            ""
+          ],
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g"
+          ],
+          "answer": 4,
+          "markedSegments": true
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "select",
+          "segments": [
+            "You [[mustn’t]] leave the path when you’re walking around the island. — ",
+            ""
+          ],
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g"
+          ],
+          "answer": 3,
+          "markedSegments": true
+        },
+        {
+          "id": "7",
+          "number": 7,
+          "input": "select",
+          "segments": [
+            "This is a great book – you [[must]] read it. — ",
+            ""
+          ],
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g"
+          ],
+          "answer": 2,
+          "markedSegments": true
+        }
+      ],
+      "wordBanks": [
+        {
+          "label": "Meanings a–g",
+          "words": [
+            "a You’re obliged to do it.",
+            "b There’s no obligation for you to do it.",
+            "c It’s important to me that you do it.",
+            "d It’s prohibited.",
+            "e It isn’t necessary for you to do it.",
+            "f It’s the right thing to do.",
+            "g It isn’t the right thing to do."
+          ]
+        }
+      ],
+      "inlineNumberedItems": true
+    },
+    {
+      "type": "exercise",
+      "id": "6a-3b",
+      "title": "b Circle the correct verbs. In each sentence two are correct and one is wrong.",
+      "instructions": "",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "example": true,
+          "exampleTextOnly": true,
+          "prompt": "I think we a must / b ought to / c should tell them about the mistake on the bill. They’ve forgotten the drinks. (Example: b and c)"
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "multiple",
+          "prompt": "The speed limit on this road is 30 kph, so you _____ drive faster than that.",
+          "options": [
+            "a  shouldn’t",
+            "b  don’t have to",
+            "c  mustn’t"
+          ],
+          "answer": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "multiple",
+          "prompt": "Service is included in the bill. We _____ leave a tip.",
+          "options": [
+            "a  don’t have to",
+            "b  needn’t",
+            "c  mustn’t"
+          ],
+          "answer": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "multiple",
+          "prompt": "I _____ call my mum tonight – it’s her birthday.",
+          "options": [
+            "a  have to",
+            "b  must",
+            "c  needn’t"
+          ],
+          "answer": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "multiple",
+          "prompt": "You _____ speak badly about other people. It isn’t very nice.",
+          "options": [
+            "a  don’t have to",
+            "b  oughtn’t to",
+            "c  shouldn’t"
+          ],
+          "answer": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "multiple",
+          "prompt": "You _____ try the seafood while you’re in Sicily – it’s delicious.",
+          "options": [
+            "a  have to",
+            "b  must",
+            "c  need"
+          ],
+          "answer": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "7",
+          "number": 7,
+          "input": "multiple",
+          "prompt": "My neighbour _____ take her son to the doctor’s last night.",
+          "options": [
+            "a  had to",
+            "b  must",
+            "c  needed to"
+          ],
+          "answer": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "6a-3c",
+      "title": "c Complete the second sentence so that it means the same as the first sentence. More than one answer may be possible.",
+      "instructions": "",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "1",
+          "number": 1,
+          "example": true,
+          "exampleTextOnly": true,
+          "prompt": "It isn’t a good idea to keep takeaway food for a long time. You shouldn’t keep takeaway food for a long time."
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "gaps",
+          "segments": [
+            "In some countries, you ",
+            " after 10.00 p.m."
+          ],
+          "answers": [
+            [
+              "mustn’t make a noise",
+              "must not make a noise"
+            ]
+          ],
+          "prompt": "In some countries, it’s prohibited to make a noise after 10.00 p.m.",
+          "inputSize": "wide"
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "gaps",
+          "segments": [
+            "Builders ",
+            " on a building site."
+          ],
+          "answers": [
+            [
+              "have to wear a helmet",
+              "must wear a helmet",
+              "need to wear a helmet"
+            ]
+          ],
+          "prompt": "Builders are obliged to wear a helmet on a building site.",
+          "inputSize": "wide"
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "gaps",
+          "segments": [
+            "You ",
+            " your shirt this morning because I did it last night!"
+          ],
+          "answers": [
+            [
+              "don’t have to iron",
+              "do not have to iron",
+              "needn’t iron",
+              "need not iron",
+              "don’t need to iron",
+              "do not need to iron"
+            ]
+          ],
+          "prompt": "It isn’t necessary for you to iron your shirt this morning because I did it last night!",
+          "inputSize": "wide"
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "gaps",
+          "segments": [
+            "You ",
+            " if you go to that restaurant."
+          ],
+          "answers": [
+            [
+              "should order the steak",
+              "ought to order the steak"
+            ]
+          ],
+          "prompt": "If you go to that restaurant, it’s a good idea to order the steak.",
+          "inputSize": "wide"
+        },
+        {
+          "id": "6",
+          "number": 6,
+          "input": "gaps",
+          "segments": [
+            "We ",
+            " any bills because everything is included in the rent."
+          ],
+          "answers": [
+            [
+              "don’t have to pay",
+              "do not have to pay",
+              "needn’t pay",
+              "need not pay",
+              "don’t need to pay",
+              "do not need to pay"
+            ]
+          ],
+          "prompt": "We aren’t obliged to pay any bills because everything is included in the rent.",
+          "inputSize": "wide"
+        },
+        {
+          "id": "7",
+          "number": 7,
+          "input": "gaps",
+          "segments": [
+            "In my country, you ",
+            " to a recycling point."
+          ],
+          "answers": [
+            [
+              "must take old batteries",
+              "have to take old batteries",
+              "need to take old batteries"
+            ]
+          ],
+          "prompt": "In my country, people are obliged to take old batteries to a recycling point.",
+          "inputSize": "wide"
+        },
+        {
+          "id": "8",
+          "number": 8,
+          "input": "gaps",
+          "segments": [
+            "You ",
+            " with matches."
+          ],
+          "answers": [
+            [
+              "mustn’t let children play",
+              "must not let children play",
+              "shouldn’t let children play",
+              "should not let children play",
+              "oughtn’t to let children play"
+            ]
+          ],
+          "prompt": "It’s dangerous to let children play with matches.",
+          "inputSize": "wide"
+        }
+      ],
+      "inlineNumberedItems": false
+    },
+    {
+      "type": "exercise",
+      "id": "6a-3d",
+      "title": "d Think about good waiters and waitresses. Write five sentences using the modal verbs in A. Use the ideas in B or your own ideas.",
+      "instructions": "",
+      "hideAnswersOnError": true,
+      "items": [
+        {
+          "id": "example",
+          "number": "",
+          "example": true,
+          "exampleTextOnly": true,
+          "prompt": "They should be friendly."
+        },
+        {
+          "id": "1",
+          "number": 1,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write your sentence…"
+        },
+        {
+          "id": "2",
+          "number": 2,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write your sentence…"
+        },
+        {
+          "id": "3",
+          "number": 3,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write your sentence…"
+        },
+        {
+          "id": "4",
+          "number": 4,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write your sentence…"
+        },
+        {
+          "id": "5",
+          "number": 5,
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write your sentence…"
+        }
+      ],
+      "wordBanks": [
+        {
+          "label": "A",
+          "words": [
+            "have to",
+            "must",
+            "need to",
+            "ought to",
+            "should"
+          ]
+        },
+        {
+          "label": "B",
+          "words": [
+            "appearance",
+            "customer service",
+            "mistakes",
+            "personality",
+            "skills"
+          ]
+        }
+      ]
+    }
+  ]
+}

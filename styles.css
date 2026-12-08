@@ -4672,3 +4672,13 @@ a.knowledge-daily-card:hover {
   .abc-choice { padding: 7px 9px; }
   .abc-question .exercise-example-label { display: none; }
 }
+
+/* Separable phrasal verbs in a continuous source text, e.g. sent ... it ... back */
+.continuous-gap-split { white-space: nowrap; }
+.continuous-gap-split .continuous-gap-input { width: 95px; max-width: 24vw; margin-inline: 3px; }
+.continuous-gap-split .continuous-gap-input:last-of-type { width: 80px; }
+@media (max-width: 600px) {
+  .continuous-gap-split { white-space: normal; }
+  .continuous-gap-split .continuous-gap-input { width: 74px; max-width: 25vw; }
+  .continuous-gap-split .continuous-gap-input:last-of-type { width: 66px; }
+}

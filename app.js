@@ -1524,6 +1524,12 @@
           return `<span class="continuous-gap continuous-gap-example" data-continuous-gap-example="${escapeHtml(gapId)}"><sup>${escapeHtml(gapId)}</sup><span class="continuous-example-label">EXAMPLE</span><span class="continuous-example-input" aria-label="Example answer for gap ${escapeHtml(gapId)}">${escapeHtml(part.answer || '')}</span>${verb}</span>`;
         }
         const widthClass = safeText(part.width) === 'wide' ? ' is-wide' : safeText(part.width) === 'medium' ? ' is-medium' : '';
+        if (part.input === 'split') {
+          // A separable phrasal verb occupies two blanks around a fixed object:
+          // "we [sent] it [back]". Keep both entries together as one answer.
+          const middle = escapeHtml(part.middle || ' ');
+          return `<span class="continuous-gap continuous-gap-split" data-continuous-gap-wrap="${escapeHtml(gapId)}"><sup>${escapeHtml(gapId)}</sup><input class="continuous-gap-input" data-continuous-gap-part="0" autocomplete="off" aria-label="Gap ${escapeHtml(gapId)}, first part">${middle}<input class="continuous-gap-input" data-continuous-gap-part="1" autocomplete="off" aria-label="Gap ${escapeHtml(gapId)}, second part">${verb}</span>`;
+        }
         if (part.input === 'select') {
           const options = Array.isArray(part.options) ? part.options : [];
           const select = `<select class="continuous-gap-input continuous-gap-select" data-continuous-gap="${escapeHtml(gapId)}" aria-label="Gap ${escapeHtml(gapId)}"><option value="">Choose</option>${options.map((option) => `<option value="${escapeHtml(option)}">${escapeHtml(option)}</option>`).join('')}</select>`;
@@ -1644,6 +1650,22 @@
     const gapDefs = (Array.isArray(block.paragraphs) ? block.paragraphs : []).flat().filter((part) => part && typeof part === 'object' && part.type === 'gap' && !part.example);
     gapDefs.forEach((gap) => {
       const id = safeText(gap.id);
+      if (gap.input === 'split') {
+        const wrap = node.querySelector(`[data-continuous-gap-wrap="${CSS.escape(id)}"]`);
+        const inputs = [...(wrap?.querySelectorAll('[data-continuous-gap-part]') || [])];
+        if (inputs.length !== 2) return;
+        const values = inputs.map((input) => input.value);
+        actual[id] = values;
+        const expected = Array.isArray(gap.answers) ? gap.answers : [];
+        const correct = expected.length === 2 && values.every((value, i) => normalizeAnswer(value) === normalizeAnswer(expected[i]));
+        total += 1;
+        if (correct) correctCount += 1;
+        inputs.forEach((input) => {
+          input.classList.toggle('is-correct', correct);
+          input.classList.toggle('is-wrong', !correct);
+        });
+        return;
+      }
       const input = node.querySelector(`[data-continuous-gap="${CSS.escape(id)}"]`);
       if (!input) return;
       const value = input.value;
@@ -1712,6 +1734,11 @@
   function restoreContinuousGapsAnswers(block, node, saved) {
     if (!saved || typeof saved !== 'object') return;
     Object.entries(saved).forEach(([id, value]) => {
+      const wrap = node.querySelector(`[data-continuous-gap-wrap="${CSS.escape(id)}"]`);
+      if (Array.isArray(value) && wrap?.querySelector('[data-continuous-gap-part]')) {
+        wrap.querySelectorAll('[data-continuous-gap-part]').forEach((input, i) => { input.value = safeText(value[i]); });
+        return;
+      }
       const input = node.querySelector(`[data-continuous-gap="${CSS.escape(id)}"]`);
       if (input) input.value = safeText(value);
     });
@@ -2174,7 +2201,7 @@
       const selectControl = `<select id="${escapeHtml(inputId)}"${compactSelectStyle}><option value="">Choose</option>${(item.options || []).map((option, optionIndex) => `<option value="${optionIndex}">${escapeHtml(option)}</option>`).join('')}</select>`;
       const segments = Array.isArray(item.segments) ? item.segments : [];
       control = segments.length >= 2
-        ? `<div class="sentence-gaps sentence-select-gap" aria-label="${prompt}"><span>${escapeHtml(segments[0] || '')}</span>${selectControl}<span>${escapeHtml(segments[1] || '')}</span></div>`
+        ? `<div class="sentence-gaps sentence-select-gap" aria-label="${prompt}"><span>${item.markedSegments === true ? renderGrammarMarkedText(segments[0] || '') : escapeHtml(segments[0] || '')}</span>${selectControl}<span>${item.markedSegments === true ? renderGrammarMarkedText(segments[1] || '') : escapeHtml(segments[1] || '')}</span></div>`
         : selectControl;
     } else if (item.input === 'textarea') {
       control = `<textarea id="${escapeHtml(inputId)}" placeholder="${escapeHtml(item.placeholder || '')}"></textarea>`;
@@ -3257,9 +3284,9 @@
           <div class="button-row"><button class="btn btn-primary" type="button" id="check-grammar">Check exercises</button><button class="btn btn-secondary" type="button" id="retry-grammar">Start again</button></div>
         </div>`;
 
-      // Restore only an active unfinished attempt. A completed topic with no active
-      // attempt opens with blank fields, so it can be practised again independently.
-      if (savedTopic.checked) {
+      // On this topic, keep the original correct answers visible and locked at 100%.
+      // Earlier grammar topics retain their existing restart behavior.
+      if (savedTopic.checked || (topic.persistCompletedAnswers === true && savedTopic.passed)) {
         exercises.forEach((block, index) => {
           const blockId = safeText(block.id, `grammar-exercise-${index + 1}`);
           const node = root.querySelector(`[data-grammar-exercise="${index}"]`);
@@ -3270,6 +3297,11 @@
 
       const checkButton = byId('check-grammar');
       const retryButton = byId('retry-grammar');
+      if (topic.persistCompletedAnswers === true && savedTopic.passed) {
+        setGrammarPracticeLocked(root, true);
+        checkButton.disabled = true;
+        retryButton.disabled = true;
+      }
 
       checkButton.addEventListener('click', () => {
         let correct = 0;
@@ -3298,9 +3330,8 @@
           passed,
           attempts: Number(previous.attempts || 0) + 1,
           bestScore,
-          // Keep the current attempt only while it still contains errors.
-          // At 100% the answers are erased; the completed topic can later be practised again from a blank state.
-          answers: percent === 100 ? {} : answers,
+          // The new topic keeps its answers locked at 100%; older topics keep prior behavior.
+          answers: percent === 100 && topic.persistCompletedAnswers !== true ? {} : answers,
           checked: percent !== 100,
           updatedAt: checkedAt,
           passedAt: passed ? checkedAt : null
@@ -3308,10 +3339,10 @@
         window.ProgressService.saveGrammarProgress(latestProgress);
 
         if (percent === 100) {
-          // Clear the visible correct answers immediately after completion.
-          // Reopening the topic shows blank fields and the Completed status.
           renderPractice();
-          byId('grammar-result').innerHTML = '<h3>100% correct · Topic completed</h3><p class="grammar-success-note">Your answers have been cleared. You can practise the topic again from scratch.</p>';
+          byId('grammar-result').innerHTML = topic.persistCompletedAnswers === true
+            ? '<h3>100% correct · Topic completed</h3><p class="grammar-success-note">All 16 answers are saved and locked. This topic is complete.</p>'
+            : '<h3>100% correct · Topic completed</h3><p class="grammar-success-note">Your answers have been cleared. You can practise the topic again from scratch.</p>';
         } else {
           byId('grammar-result').innerHTML = `<h3>Score: ${correct} of ${total}</h3><p class="muted">${percent}% correct</p><p class="grammar-success-note">The answers that need another try are highlighted. Correct only those places and check again.</p>`;
         }

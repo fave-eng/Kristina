@@ -4048,5 +4048,208 @@ window.VOCABULARY_DATA = [
         "exampleRu": "Угощайся бутербродами."
       }
     ]
+  },
+  {
+    "id": "vocab-lesson-33-restaurant-and-obligation",
+    "title": "Restaurant service & rules",
+    "label": "Lesson 33 · Restaurant problems and rules",
+    "icon": "🍽️",
+    "type": "lesson",
+    "linkedLessonId": "lesson-33",
+    "page": "vocabulary.html?id=vocab-lesson-33-restaurant-and-obligation",
+    "words": [
+      {
+        "id": "lesson-33-lobster-stew",
+        "en": "lobster stew",
+        "ru": "рагу из омара",
+        "transcription": "/ˈlɒbstə stjuː/",
+        "exampleEn": "We ordered lobster stew.",
+        "exampleRu": "Мы заказали рагу из омара."
+      },
+      {
+        "id": "lesson-33-book-a-table",
+        "en": "book a table",
+        "ru": "забронировать столик",
+        "transcription": "/bʊk ə ˈteɪbəl/",
+        "exampleEn": "I booked a table for seven.",
+        "exampleRu": "Я забронировала столик на семь часов."
+      },
+      {
+        "id": "lesson-33-clear-the-table",
+        "en": "clear the table",
+        "ru": "убрать со стола",
+        "transcription": "/klɪə ðə ˈteɪbəl/",
+        "exampleEn": "The waiter cleared the table.",
+        "exampleRu": "Официант убрал со стола."
+      },
+      {
+        "id": "lesson-33-take-an-order",
+        "en": "take an order",
+        "ru": "принять заказ",
+        "transcription": "/teɪk ən ˈɔːdə/",
+        "exampleEn": "She took our order quickly.",
+        "exampleRu": "Она быстро приняла наш заказ."
+      },
+      {
+        "id": "lesson-33-pour",
+        "en": "pour",
+        "ru": "наливать (жидкость)",
+        "transcription": "/pɔː/",
+        "exampleEn": "He poured water into my glass.",
+        "exampleRu": "Он налил воду в мой стакан."
+      },
+      {
+        "id": "lesson-33-serve",
+        "en": "serve",
+        "ru": "обслуживать; подавать",
+        "transcription": "/sɜːv/",
+        "exampleEn": "They serve lunch from noon.",
+        "exampleRu": "Они подают обед с полудня."
+      },
+      {
+        "id": "lesson-33-send-back",
+        "en": "send back",
+        "ru": "вернуть (еду, товар)",
+        "transcription": "/send bæk/",
+        "exampleEn": "I sent the soup back because it was cold.",
+        "exampleRu": "Я вернула суп, потому что он был холодным."
+      },
+      {
+        "id": "lesson-33-bill",
+        "en": "bill",
+        "ru": "счёт (в ресторане)",
+        "transcription": "/bɪl/",
+        "exampleEn": "Could we have the bill, please?",
+        "exampleRu": "Можно нам счёт, пожалуйста?"
+      },
+      {
+        "id": "lesson-33-tip",
+        "en": "tip",
+        "ru": "чаевые",
+        "transcription": "/tɪp/",
+        "exampleEn": "We left a tip for the waiter.",
+        "exampleRu": "Мы оставили чаевые официанту."
+      },
+      {
+        "id": "lesson-33-overworked",
+        "en": "overworked",
+        "ru": "перегруженный работой",
+        "transcription": "/ˌəʊvəˈwɜːkt/",
+        "exampleEn": "The waiter looked overworked.",
+        "exampleRu": "Официант выглядел перегруженным работой."
+      },
+      {
+        "id": "lesson-33-overcooked",
+        "en": "overcooked",
+        "ru": "переваренный; пережаренный",
+        "transcription": "/ˌəʊvəˈkʊkt/",
+        "exampleEn": "The vegetables were overcooked.",
+        "exampleRu": "Овощи были переваренными."
+      },
+      {
+        "id": "lesson-33-undercooked",
+        "en": "undercooked",
+        "ru": "недоваренный; недожаренный",
+        "transcription": "/ˌʌndəˈkʊkt/",
+        "exampleEn": "The chicken was undercooked.",
+        "exampleRu": "Курица была недостаточно приготовлена."
+      },
+      {
+        "id": "lesson-33-understaffed",
+        "en": "understaffed",
+        "ru": "с недостаточным количеством сотрудников",
+        "transcription": "/ˌʌndəˈstɑːft/",
+        "exampleEn": "The restaurant was understaffed.",
+        "exampleRu": "В ресторане не хватало сотрудников."
+      },
+      {
+        "id": "lesson-33-bacon-and-eggs",
+        "en": "bacon and eggs",
+        "ru": "бекон с яйцами",
+        "transcription": "/ˌbeɪkən ən ˈeɡz/",
+        "exampleEn": "We had bacon and eggs for breakfast.",
+        "exampleRu": "На завтрак мы ели бекон с яйцами."
+      },
+      {
+        "id": "lesson-33-strawberries-and-cream",
+        "en": "strawberries and cream",
+        "ru": "клубника со сливками",
+        "transcription": "/ˌstrɔːbəriz ən ˈkriːm/",
+        "exampleEn": "They had strawberries and cream.",
+        "exampleRu": "Они ели клубнику со сливками."
+      },
+      {
+        "id": "lesson-33-speed-limit",
+        "en": "speed limit",
+        "ru": "ограничение скорости",
+        "transcription": "/ˈspiːd ˌlɪmɪt/",
+        "exampleEn": "The speed limit is 30 kilometres an hour.",
+        "exampleRu": "Ограничение скорости — 30 километров в час."
+      },
+      {
+        "id": "lesson-33-building-site",
+        "en": "building site",
+        "ru": "строительная площадка",
+        "transcription": "/ˈbɪldɪŋ saɪt/",
+        "exampleEn": "You must wear a helmet on a building site.",
+        "exampleRu": "На строительной площадке нужно носить каску."
+      },
+      {
+        "id": "lesson-33-helmet",
+        "en": "helmet",
+        "ru": "защитный шлем; каска",
+        "transcription": "/ˈhelmɪt/",
+        "exampleEn": "The builders wear helmets.",
+        "exampleRu": "Строители носят каски."
+      },
+      {
+        "id": "lesson-33-recycling-point",
+        "en": "recycling point",
+        "ru": "пункт приёма вторсырья",
+        "transcription": "/ˈriːsaɪklɪŋ pɔɪnt/",
+        "exampleEn": "Take old batteries to a recycling point.",
+        "exampleRu": "Отнесите старые батарейки в пункт приёма вторсырья."
+      },
+      {
+        "id": "lesson-33-customer-service",
+        "en": "customer service",
+        "ru": "обслуживание клиентов",
+        "transcription": "/ˈkʌstəmə ˌsɜːvɪs/",
+        "exampleEn": "Good customer service matters.",
+        "exampleRu": "Хорошее обслуживание клиентов важно."
+      },
+      {
+        "id": "lesson-33-takeaway-food",
+        "en": "takeaway food",
+        "ru": "еда навынос",
+        "transcription": "/ˈteɪkəweɪ fuːd/",
+        "exampleEn": "Don’t keep takeaway food warm for hours.",
+        "exampleRu": "Не держите еду навынос тёплой часами."
+      },
+      {
+        "id": "lesson-33-disappear-for-ages",
+        "en": "disappear for ages",
+        "ru": "надолго пропасть",
+        "transcription": "/ˌdɪsəˈpɪə fər ˈeɪdʒɪz/",
+        "exampleEn": "The waiter disappeared for ages.",
+        "exampleRu": "Официант надолго пропал."
+      },
+      {
+        "id": "lesson-33-obliged",
+        "en": "obliged",
+        "ru": "обязанный",
+        "transcription": "/əˈblaɪdʒd/",
+        "exampleEn": "Workers are obliged to follow safety rules.",
+        "exampleRu": "Работники обязаны соблюдать правила безопасности."
+      },
+      {
+        "id": "lesson-33-prohibited",
+        "en": "prohibited",
+        "ru": "запрещённый",
+        "transcription": "/prəˈhɪbɪtɪd/",
+        "exampleEn": "Smoking is prohibited here.",
+        "exampleRu": "Здесь курение запрещено."
+      }
+    ]
   }
 ];

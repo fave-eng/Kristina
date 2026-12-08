@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Personal English learning space">
   <title>Vocabulary trainer</title>
-  <link rel="stylesheet" href="styles.css?v=20261109-30">
+  <link rel="stylesheet" href="styles.css?v=20261208-33">
   <style>
     .vocab-back-link {
       display: inline-flex;
@@ -64,9 +64,9 @@
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
   <script src="config.js" defer></script>
-  <script src="data/vocabulary-data.js?v=20261109-30" defer></script>
-  <script src="data/grammar-data.js" defer></script>
-  <script src="app.js?v=20261109-30" defer></script>
+  <script src="data/vocabulary-data.js?v=20261208-33" defer></script>
+  <script src="data/grammar-data.js?v=20261208-33" defer></script>
+  <script src="app.js?v=20261208-33" defer></script>
 </head>
 <body class="has-bottom-nav" data-page="vocabulary" data-view="vocabulary">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -119,10 +119,10 @@
         }
       }
 
-      function showAudioError(message) {
+      function showAudioError() {
         const toast = document.getElementById('app-toast');
         if (!toast) return;
-        toast.textContent = message || 'Pronunciation is unavailable on this device.';
+        toast.textContent = 'Pronunciation is unavailable on this device.';
         toast.classList.add('show');
         window.setTimeout(() => toast.classList.remove('show'), 2800);
       }
@@ -149,16 +149,6 @@
         utterance.rate = 1;
         utterance.pitch = 1;
         utterance.volume = 1;
-        // English Corner: use only the exact British Daniel voice selected by the teacher.
-        const danielVoice = (speech.getVoices?.() || []).find(
-          (voice) => voice.voiceURI === 'com.apple.voice.compact.en-GB.Daniel'
-        );
-        if (!danielVoice) {
-          stopAudio();
-          showAudioError('Daniel (British English) is unavailable on this device.');
-          return;
-        }
-        utterance.voice = danielVoice;
 
         utterance.onend = () => {
           if (activeButton === button) stopAudio();
