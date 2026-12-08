@@ -1,0 +1,451 @@
+{
+  "id": "lesson-35",
+  "number": 35,
+  "title": "Do it yourself · 6B (continued)",
+  "subtitle": "Vocabulary: DIY and repairs, paraphrasing · Workbook p. 44",
+  "status": "available",
+  "publishedAt": "2026-12-08",
+  "totalPoints": 26,
+  "vocabularyId": "vocab-lesson-35-diy-and-repairs",
+  "notification": {
+    "enabled": true,
+    "version": 1
+  },
+  "blocks": [
+    {
+      "type": "section",
+      "title": "VOCABULARY DIY and repairs, paraphrasing",
+      "sectionNumber": 2,
+      "titleLead": "VOCABULARY",
+      "titleTail": "DIY and repairs, paraphrasing"
+    },
+    {
+      "type": "exercise",
+      "id": "6b-2a",
+      "title": "a Complete the crossword.",
+      "instructions": "",
+      "layout": "crossword-grid",
+      "gridColumns": 16,
+      "gridRows": 16,
+      "entries": [
+        {
+          "id": "1-across",
+          "number": 1,
+          "direction": "across",
+          "row": 1,
+          "col": 4,
+          "answer": "spanner",
+          "clue": "It’s a tool with two shaped ends that you use for tightening or loosening small pieces of metal called nuts.",
+          "example": true
+        },
+        {
+          "id": "5-across",
+          "number": 5,
+          "direction": "across",
+          "row": 3,
+          "col": 1,
+          "answer": "hammer",
+          "clue": "It’s a tool with a heavy metal head that you use for hitting nails."
+        },
+        {
+          "id": "6-across",
+          "number": 6,
+          "direction": "across",
+          "row": 3,
+          "col": 13,
+          "answer": "wire",
+          "clue": "It’s a long thin piece of metal that can carry electric currents or you use to tie things."
+        },
+        {
+          "id": "8-across",
+          "number": 8,
+          "direction": "across",
+          "row": 5,
+          "col": 1,
+          "answer": "ladder",
+          "clue": "It’s something you use to climb up, e.g. to paint a ceiling."
+        },
+        {
+          "id": "9-across",
+          "number": 9,
+          "direction": "across",
+          "row": 5,
+          "col": 10,
+          "answer": "padlock",
+          "clue": "It’s an object you could use to stop people from opening a gate."
+        },
+        {
+          "id": "11-across",
+          "number": 11,
+          "direction": "across",
+          "row": 9,
+          "col": 11,
+          "answer": "bucket",
+          "clue": "It’s an object you use for carrying water."
+        },
+        {
+          "id": "13-across",
+          "number": 13,
+          "direction": "across",
+          "row": 10,
+          "col": 1,
+          "answer": "screwdriver",
+          "clue": "It’s a tool you use for tightening screws."
+        },
+        {
+          "id": "16-across",
+          "number": 16,
+          "direction": "across",
+          "row": 13,
+          "col": 5,
+          "answer": "drill",
+          "clue": "It’s a tool you use for making holes."
+        },
+        {
+          "id": "2-down",
+          "number": 2,
+          "direction": "down",
+          "row": 1,
+          "col": 5,
+          "answer": "pieceofwood",
+          "clue": "It’s a thing you might need to buy if you want to make a piece of furniture, e.g. a table, some shelves, etc.",
+          "pattern": "PIECE OF WOOD"
+        },
+        {
+          "id": "3-down",
+          "number": 3,
+          "direction": "down",
+          "row": 1,
+          "col": 8,
+          "answer": "nails",
+          "clue": "They’re made of metal and you can put them in a wall to hang pictures on."
+        },
+        {
+          "id": "4-down",
+          "number": 4,
+          "direction": "down",
+          "row": 2,
+          "col": 15,
+          "answer": "bricks",
+          "clue": "They’re used to build walls."
+        },
+        {
+          "id": "7-down",
+          "number": 7,
+          "direction": "down",
+          "row": 4,
+          "col": 11,
+          "answer": "paintbrush",
+          "clue": "It’s what you use to put paint on, e.g. a wall."
+        },
+        {
+          "id": "10-down",
+          "number": 10,
+          "direction": "down",
+          "row": 8,
+          "col": 13,
+          "answer": "screws",
+          "clue": "They’re made of metal and you can use them to fix two things together."
+        },
+        {
+          "id": "12-down",
+          "number": 12,
+          "direction": "down",
+          "row": 9,
+          "col": 16,
+          "answer": "tap",
+          "clue": "It’s what you turn to let water out of a pipe."
+        },
+        {
+          "id": "14-down",
+          "number": 14,
+          "direction": "down",
+          "row": 10,
+          "col": 3,
+          "answer": "rope",
+          "clue": "It’s a kind of very thick strong string that you use for tying or lifting heavy things."
+        },
+        {
+          "id": "15-down",
+          "number": 15,
+          "direction": "down",
+          "row": 12,
+          "col": 7,
+          "answer": "tiles",
+          "clue": "They’re things you can use to cover the bathroom wall."
+        }
+      ],
+      "hideAnswersOnError": true
+    },
+    {
+      "type": "exercise",
+      "id": "6b-2b",
+      "title": "b Complete the conversations.",
+      "instructions": "",
+      "layout": "dialogue",
+      "dialogueLines": [
+        {
+          "speaker": "A",
+          "text": "1  This lamp isn’t working."
+        },
+        {
+          "speaker": "B",
+          "text": "Hang on. I’ll change the light bulb."
+        },
+        {
+          "speaker": "A",
+          "text": "2  It’s very dark outside."
+        },
+        {
+          "speaker": "B",
+          "itemIds": [
+            "2"
+          ]
+        },
+        {
+          "speaker": "A",
+          "text": "3  How do you lock this door?"
+        },
+        {
+          "speaker": "B",
+          "itemIds": [
+            "3"
+          ]
+        },
+        {
+          "speaker": "A",
+          "text": "4  I need to light the candles."
+        },
+        {
+          "speaker": "B",
+          "itemIds": [
+            "4"
+          ]
+        },
+        {
+          "speaker": "A",
+          "text": "5  I’ve bought some wrapping paper for Mary’s present."
+        },
+        {
+          "speaker": "B",
+          "itemIds": [
+            "5"
+          ]
+        },
+        {
+          "speaker": "A",
+          "text": "6  I need to stick this photo on my application form."
+        },
+        {
+          "speaker": "B",
+          "itemIds": [
+            "6"
+          ]
+        },
+        {
+          "speaker": "A",
+          "text": "7  How wide is our bedroom window?"
+        },
+        {
+          "speaker": "B",
+          "itemIds": [
+            "7"
+          ]
+        },
+        {
+          "speaker": "A",
+          "text": "8  I want to put up this poster."
+        },
+        {
+          "speaker": "B",
+          "itemIds": [
+            "8"
+          ]
+        },
+        {
+          "speaker": "A",
+          "text": "9  How can I tie up this parcel?"
+        },
+        {
+          "speaker": "B",
+          "itemIds": [
+            "9"
+          ]
+        },
+        {
+          "speaker": "A",
+          "text": "10  This plug doesn’t work."
+        },
+        {
+          "speaker": "B",
+          "itemIds": [
+            "10"
+          ]
+        },
+        {
+          "speaker": "A",
+          "text": "11  Do you have any scissors?"
+        },
+        {
+          "speaker": "B",
+          "itemIds": [
+            "11"
+          ]
+        },
+        {
+          "speaker": "A",
+          "text": "12  Can you sew on this button?"
+        },
+        {
+          "speaker": "B",
+          "itemIds": [
+            "12"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "2",
+          "number": "",
+          "input": "gaps",
+          "segments": [
+            "Don’t worry. I’ll take a t",
+            "."
+          ],
+          "answers": [
+            "orch"
+          ]
+        },
+        {
+          "id": "3",
+          "number": "",
+          "input": "gaps",
+          "segments": [
+            "You have to pull the h",
+            " up."
+          ],
+          "answers": [
+            "andle"
+          ]
+        },
+        {
+          "id": "4",
+          "number": "",
+          "input": "gaps",
+          "segments": [
+            "There’s a b",
+            " of m",
+            " in the drawer."
+          ],
+          "answers": [
+            "ox",
+            "atches"
+          ]
+        },
+        {
+          "id": "5",
+          "number": "",
+          "input": "gaps",
+          "segments": [
+            "Great! Do we have any s",
+            "?"
+          ],
+          "answers": [
+            "cissors"
+          ]
+        },
+        {
+          "id": "6",
+          "number": "",
+          "input": "gaps",
+          "segments": [
+            "OK. Here’s the gl",
+            "."
+          ],
+          "answers": [
+            "ue"
+          ]
+        },
+        {
+          "id": "7",
+          "number": "",
+          "input": "gaps",
+          "segments": [
+            "I don’t know. Use the t",
+            " m",
+            "."
+          ],
+          "answers": [
+            "ape",
+            "easure"
+          ]
+        },
+        {
+          "id": "8",
+          "number": "",
+          "input": "gaps",
+          "segments": [
+            "OK. Here are some dr",
+            " p",
+            "."
+          ],
+          "answers": [
+            "awing",
+            "ins"
+          ]
+        },
+        {
+          "id": "9",
+          "number": "",
+          "input": "gaps",
+          "segments": [
+            "Why don’t you use a piece of str",
+            "?"
+          ],
+          "answers": [
+            "ing"
+          ]
+        },
+        {
+          "id": "10",
+          "number": "",
+          "input": "gaps",
+          "segments": [
+            "Oh. You might need to change the f",
+            "."
+          ],
+          "answers": [
+            "use"
+          ]
+        },
+        {
+          "id": "11",
+          "number": "",
+          "input": "gaps",
+          "segments": [
+            "No, but you can use my p",
+            "."
+          ],
+          "answers": [
+            "enknife"
+          ]
+        },
+        {
+          "id": "12",
+          "number": "",
+          "input": "gaps",
+          "segments": [
+            "OK, but I’ll need a n",
+            " and thr",
+            "."
+          ],
+          "answers": [
+            "eedle",
+            "ead"
+          ]
+        }
+      ],
+      "hideAnswersOnError": true
+    }
+  ]
+}

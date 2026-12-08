@@ -4342,5 +4342,232 @@ window.VOCABULARY_DATA = [
         "exampleRu": "Мы очень рады прийти на ужин."
       }
     ]
+  },
+  {
+    "id": "vocab-lesson-35-diy-and-repairs",
+    "title": "DIY and repairs",
+    "label": "Lesson 35 · DIY and repairs",
+    "icon": "🛠️",
+    "type": "lesson",
+    "linkedLessonId": "lesson-35",
+    "page": "vocabulary.html?id=vocab-lesson-35-diy-and-repairs",
+    "words": [
+      {
+        "id": "lesson-35-spanner",
+        "en": "spanner",
+        "ru": "гаечный ключ",
+        "transcription": "/ˈspænə/",
+        "exampleEn": "Use a spanner to loosen the nut.",
+        "exampleRu": "Ослабь гайку гаечным ключом."
+      },
+      {
+        "id": "lesson-35-hammer",
+        "en": "hammer",
+        "ru": "молоток",
+        "transcription": "/ˈhæmə/",
+        "exampleEn": "You need a hammer to drive in the nails.",
+        "exampleRu": "Тебе нужен молоток, чтобы забить гвозди."
+      },
+      {
+        "id": "lesson-35-wire",
+        "en": "wire",
+        "ru": "проволока; провод",
+        "transcription": "/ˈwaɪə/",
+        "exampleEn": "The wire carries electricity.",
+        "exampleRu": "Этот провод проводит электричество."
+      },
+      {
+        "id": "lesson-35-padlock",
+        "en": "padlock",
+        "ru": "навесной замок",
+        "transcription": "/ˈpædlɒk/",
+        "exampleEn": "There is a padlock on the gate.",
+        "exampleRu": "На воротах висит навесной замок."
+      },
+      {
+        "id": "lesson-35-bucket",
+        "en": "bucket",
+        "ru": "ведро",
+        "transcription": "/ˈbʌkɪt/",
+        "exampleEn": "Fill the bucket with water.",
+        "exampleRu": "Наполни ведро водой."
+      },
+      {
+        "id": "lesson-35-screwdriver",
+        "en": "screwdriver",
+        "ru": "отвёртка",
+        "transcription": "/ˈskruːdraɪvə/",
+        "exampleEn": "Pass me the screwdriver, please.",
+        "exampleRu": "Передай мне отвёртку, пожалуйста."
+      },
+      {
+        "id": "lesson-35-drill",
+        "en": "drill",
+        "ru": "дрель",
+        "transcription": "/drɪl/",
+        "exampleEn": "We need a drill to make a hole.",
+        "exampleRu": "Нам нужна дрель, чтобы просверлить отверстие."
+      },
+      {
+        "id": "lesson-35-piece-of-wood",
+        "en": "piece of wood",
+        "ru": "кусок дерева; деревянная заготовка",
+        "transcription": "/ˌpiːs əv ˈwʊd/",
+        "exampleEn": "We need a piece of wood for the shelf.",
+        "exampleRu": "Для полки нам нужен кусок дерева."
+      },
+      {
+        "id": "lesson-35-nails",
+        "en": "nails",
+        "ru": "гвозди",
+        "transcription": "/neɪlz/",
+        "exampleEn": "The picture is hanging on two nails.",
+        "exampleRu": "Картина висит на двух гвоздях."
+      },
+      {
+        "id": "lesson-35-bricks",
+        "en": "bricks",
+        "ru": "кирпичи",
+        "transcription": "/brɪks/",
+        "exampleEn": "The builders used red bricks.",
+        "exampleRu": "Строители использовали красные кирпичи."
+      },
+      {
+        "id": "lesson-35-paintbrush",
+        "en": "paintbrush",
+        "ru": "малярная кисть",
+        "transcription": "/ˈpeɪntbrʌʃ/",
+        "exampleEn": "Use a paintbrush for the edges.",
+        "exampleRu": "Для краёв используй малярную кисть."
+      },
+      {
+        "id": "lesson-35-screws",
+        "en": "screws",
+        "ru": "шурупы; винты",
+        "transcription": "/skruːz/",
+        "exampleEn": "The screws keep the pieces together.",
+        "exampleRu": "Шурупы скрепляют детали."
+      },
+      {
+        "id": "lesson-35-tap",
+        "en": "tap",
+        "ru": "водопроводный кран",
+        "transcription": "/tæp/",
+        "exampleEn": "Turn off the tap when you finish.",
+        "exampleRu": "Закрой кран, когда закончишь."
+      },
+      {
+        "id": "lesson-35-rope",
+        "en": "rope",
+        "ru": "верёвка; канат",
+        "transcription": "/rəʊp/",
+        "exampleEn": "Tie the boxes with rope.",
+        "exampleRu": "Свяжи коробки верёвкой."
+      },
+      {
+        "id": "lesson-35-tiles",
+        "en": "tiles",
+        "ru": "плитка (облицовочная)",
+        "transcription": "/taɪlz/",
+        "exampleEn": "We need new tiles for the bathroom.",
+        "exampleRu": "Нам нужна новая плитка для ванной."
+      },
+      {
+        "id": "lesson-35-light-bulb",
+        "en": "light bulb",
+        "ru": "лампочка",
+        "transcription": "/ˈlaɪt bʌlb/",
+        "exampleEn": "The light bulb needs replacing.",
+        "exampleRu": "Лампочку нужно заменить."
+      },
+      {
+        "id": "lesson-35-torch",
+        "en": "torch",
+        "ru": "фонарик (BrE)",
+        "transcription": "/tɔːtʃ/",
+        "exampleEn": "Take a torch if you go outside.",
+        "exampleRu": "Возьми фонарик, если выйдешь на улицу."
+      },
+      {
+        "id": "lesson-35-handle",
+        "en": "handle",
+        "ru": "ручка (двери, предмета)",
+        "transcription": "/ˈhændəl/",
+        "exampleEn": "Pull the handle up to lock the door.",
+        "exampleRu": "Подними ручку, чтобы запереть дверь."
+      },
+      {
+        "id": "lesson-35-box-of-matches",
+        "en": "box of matches",
+        "ru": "коробок спичек",
+        "transcription": "/ˌbɒks əv ˈmætʃɪz/",
+        "exampleEn": "There is a box of matches in the drawer.",
+        "exampleRu": "В ящике лежит коробок спичек."
+      },
+      {
+        "id": "lesson-35-glue",
+        "en": "glue",
+        "ru": "клей",
+        "transcription": "/ɡluː/",
+        "exampleEn": "Use glue to stick the photo on the form.",
+        "exampleRu": "Используй клей, чтобы приклеить фото к анкете."
+      },
+      {
+        "id": "lesson-35-tape-measure",
+        "en": "tape measure",
+        "ru": "рулетка (измерительная)",
+        "transcription": "/ˈteɪp ˌmeʒə/",
+        "exampleEn": "Use a tape measure to check the width.",
+        "exampleRu": "Измерь ширину рулеткой."
+      },
+      {
+        "id": "lesson-35-drawing-pins",
+        "en": "drawing pins",
+        "ru": "канцелярские кнопки",
+        "transcription": "/ˈdrɔːɪŋ pɪnz/",
+        "exampleEn": "Use drawing pins to put up the poster.",
+        "exampleRu": "Прикрепи плакат канцелярскими кнопками."
+      },
+      {
+        "id": "lesson-35-string",
+        "en": "string",
+        "ru": "бечёвка; тонкая верёвка",
+        "transcription": "/strɪŋ/",
+        "exampleEn": "Tie the parcel with string.",
+        "exampleRu": "Перевяжи посылку бечёвкой."
+      },
+      {
+        "id": "lesson-35-fuse",
+        "en": "fuse",
+        "ru": "предохранитель",
+        "transcription": "/fjuːz/",
+        "exampleEn": "The fuse needs changing.",
+        "exampleRu": "Предохранитель нужно заменить."
+      },
+      {
+        "id": "lesson-35-penknife",
+        "en": "penknife",
+        "ru": "перочинный нож",
+        "transcription": "/ˈpennaɪf/",
+        "exampleEn": "You can open the package with a penknife.",
+        "exampleRu": "Ты можешь открыть упаковку перочинным ножом."
+      },
+      {
+        "id": "lesson-35-needle",
+        "en": "needle",
+        "ru": "игла",
+        "transcription": "/ˈniːdəl/",
+        "exampleEn": "Use a needle to sew on the button.",
+        "exampleRu": "Пришей пуговицу иглой."
+      },
+      {
+        "id": "lesson-35-thread",
+        "en": "thread",
+        "ru": "нитка; нить",
+        "transcription": "/θred/",
+        "exampleEn": "I need some thread to sew the button on.",
+        "exampleRu": "Мне нужна нитка, чтобы пришить пуговицу."
+      }
+    ]
   }
 ];

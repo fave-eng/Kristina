@@ -4682,3 +4682,16 @@ a.knowledge-daily-card:hover {
   .continuous-gap-split .continuous-gap-input { width: 74px; max-width: 25vw; }
   .continuous-gap-split .continuous-gap-input:last-of-type { width: 66px; }
 }
+
+/* Homework 35: compact paired conversations and original-format crossword. */
+[data-task="6b-2a"] .crossword-grid-workspace { padding-bottom: 20px; }
+[data-task="6b-2b"] .dialogue-exercise { gap: 0; border-radius: 14px; }
+[data-task="6b-2b"] .dialogue-line { box-shadow: none; border-radius: 0; border-bottom: 0; padding: 9px 13px; }
+[data-task="6b-2b"] .dialogue-line:nth-child(odd) { margin-top: 12px; border-radius: 12px 12px 0 0; background: #fff; }
+[data-task="6b-2b"] .dialogue-line:nth-child(even) { border-radius: 0 0 12px 12px; border-bottom: 1px solid #dce4ee; background: #eef2ff; }
+[data-task="6b-2b"] .dialogue-utterance { line-height: 2.1; }
+[data-task="6b-2b"] .dialogue-gap-input { width: clamp(70px, 16vw, 125px); }
+@media(max-width:520px) {
+ [data-task="6b-2b"] .dialogue-line { grid-template-columns: 27px minmax(0,1fr); padding: 8px 9px; gap: 8px; }
+ [data-task="6b-2b"] .dialogue-gap-input { width: min(100%, 95px); }
+}
